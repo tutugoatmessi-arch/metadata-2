@@ -2,6 +2,29 @@
   "_lastChecked": 1789817909,
   "_history": [
     {
+      "buildId": "26442335",
+      "branch": "public",
+      "timeUpdated": 1793826394,
+      "firstSeen": 1795926066,
+      "manifests": {
+        "228989": {
+          "gid": "5753583882400741046",
+          "size": 25674515,
+          "download": 25108528
+        },
+        "228990": {
+          "gid": "1829726630299308803",
+          "size": 102931551,
+          "download": 100658080
+        },
+        "2215201": {
+          "gid": "553420255090038118",
+          "size": 48437626389,
+          "download": 46781422992
+        }
+      }
+    },
+    {
       "buildId": "25720154",
       "branch": "public",
       "timeUpdated": 1791173130,
@@ -423,14 +446,28 @@
         "oslist": "windows"
       },
       "depotfromapp": "228980",
-      "sharedinstall": "1"
+      "sharedinstall": "1",
+      "manifests": {
+        "public": {
+          "download": "25108528",
+          "gid": "5753583882400741046",
+          "size": "25674515"
+        }
+      }
     },
     "228990": {
       "config": {
         "oslist": "windows"
       },
       "depotfromapp": "228980",
-      "sharedinstall": "1"
+      "sharedinstall": "1",
+      "manifests": {
+        "public": {
+          "download": "100658080",
+          "gid": "1829726630299308803",
+          "size": "102931551"
+        }
+      }
     },
     "baselanguages": "arabic,brazilian,danish,dutch,english,french,german,italian,japanese,koreana,latam,polish,russian,schinese,spanish,tchinese",
     "branches": {
