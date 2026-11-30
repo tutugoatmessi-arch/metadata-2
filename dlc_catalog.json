@@ -1,5 +1,5 @@
 {
-  "updated_at": 1796012346,
+  "updated_at": 1796060210,
   "total_games": 73,
   "total_dlcs": 783,
   "games": {
@@ -2713,18 +2713,20 @@
     "1190050": {
       "appid": "1190050",
       "name": "AppID 1190050",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1190050/header.jpg",
+      "image": "",
       "parent": "1174180",
       "store_visible": false,
-      "metadata_file": ""
+      "metadata_file": "1174180/DLCs/1190050.json",
+      "metadata_status": "parent_appinfo"
     },
     "1190051": {
       "appid": "1190051",
       "name": "AppID 1190051",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1190051/header.jpg",
+      "image": "",
       "parent": "1174180",
       "store_visible": false,
-      "metadata_file": ""
+      "metadata_file": "1174180/DLCs/1190051.json",
+      "metadata_status": "parent_appinfo"
     },
     "1209880": {
       "appid": "1209880",
@@ -7254,6 +7256,14 @@
       "full_appinfo": 13,
       "steam_store": 0,
       "parent_appinfo": 1,
+      "missing_files": []
+    },
+    "1174180": {
+      "discovered": 2,
+      "stored": 2,
+      "full_appinfo": 0,
+      "steam_store": 0,
+      "parent_appinfo": 2,
       "missing_files": []
     }
   }
