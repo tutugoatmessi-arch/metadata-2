@@ -1,5 +1,5 @@
 {
-  "updated_at": 1795926103,
+  "updated_at": 1796012346,
   "total_games": 73,
   "total_dlcs": 783,
   "games": {
@@ -6861,7 +6861,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4357560/6f1618e7ade97f89d9582c5f4023f6de00ecbef5/header.jpg",
       "parent": "4356430",
       "store_visible": false,
-      "metadata_file": "4356430/DLCs/4357560.json"
+      "metadata_file": "4356430/DLCs/4357560.json",
+      "metadata_status": "appinfo"
     },
     "4357570": {
       "appid": "4357570",
@@ -6869,7 +6870,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4357570/793455e71b9457c2a6b3027c1037a826ebb0e2dd/header.jpg",
       "parent": "4356430",
       "store_visible": false,
-      "metadata_file": "4356430/DLCs/4357570.json"
+      "metadata_file": "4356430/DLCs/4357570.json",
+      "metadata_status": "appinfo"
     },
     "4357580": {
       "appid": "4357580",
@@ -6877,7 +6879,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4357580/5774919e6da703ec072e855e7f42c09aa1bdfff6/header.jpg",
       "parent": "4356430",
       "store_visible": false,
-      "metadata_file": "4356430/DLCs/4357580.json"
+      "metadata_file": "4356430/DLCs/4357580.json",
+      "metadata_status": "appinfo"
     },
     "4357590": {
       "appid": "4357590",
@@ -6885,7 +6888,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4357590/f808c2ceb9f71b2c482ffd12a81dc4992f3bf903/header.jpg",
       "parent": "4356430",
       "store_visible": false,
-      "metadata_file": "4356430/DLCs/4357590.json"
+      "metadata_file": "4356430/DLCs/4357590.json",
+      "metadata_status": "appinfo"
     },
     "4357600": {
       "appid": "4357600",
@@ -6893,7 +6897,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4357600/b62bf360ea042182814ade8b22baddb8861b97ee/header.jpg",
       "parent": "4356430",
       "store_visible": false,
-      "metadata_file": "4356430/DLCs/4357600.json"
+      "metadata_file": "4356430/DLCs/4357600.json",
+      "metadata_status": "appinfo"
     },
     "4357610": {
       "appid": "4357610",
@@ -6901,7 +6906,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4357610/7486a69f614ce15c5b94e671ba235f2668153317/header.jpg",
       "parent": "4356430",
       "store_visible": false,
-      "metadata_file": "4356430/DLCs/4357610.json"
+      "metadata_file": "4356430/DLCs/4357610.json",
+      "metadata_status": "appinfo"
     },
     "4357620": {
       "appid": "4357620",
@@ -6909,7 +6915,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4357620/0e68037f967781d7e3745c9af8c2717ea54c056e/header.jpg",
       "parent": "4356430",
       "store_visible": false,
-      "metadata_file": "4356430/DLCs/4357620.json"
+      "metadata_file": "4356430/DLCs/4357620.json",
+      "metadata_status": "appinfo"
     },
     "4357630": {
       "appid": "4357630",
@@ -6917,7 +6924,8 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4357630/dc483847b9309d42ce9bd28d6b4b50b6bb8c0f67/header.jpg",
       "parent": "4356430",
       "store_visible": false,
-      "metadata_file": "4356430/DLCs/4357630.json"
+      "metadata_file": "4356430/DLCs/4357630.json",
+      "metadata_status": "appinfo"
     },
     "4383600": {
       "appid": "4383600",
@@ -7115,50 +7123,56 @@
     "4687050": {
       "appid": "4687050",
       "name": "NBA 2K27 - High Resolution Textures",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4687050/header.jpg",
+      "image": "",
       "parent": "4356430",
       "store_visible": false,
-      "metadata_file": "4356430/DLCs/4687050.json"
+      "metadata_file": "4356430/DLCs/4687050.json",
+      "metadata_status": "appinfo"
     },
     "4691140": {
       "appid": "4691140",
       "name": "NBA 2K27 Bonus Pack",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4691140/header.jpg",
+      "image": "",
       "parent": "4356430",
       "store_visible": false,
-      "metadata_file": "4356430/DLCs/4691140.json"
+      "metadata_file": "4356430/DLCs/4691140.json",
+      "metadata_status": "appinfo"
     },
     "4691150": {
       "appid": "4691150",
       "name": "NBA 2K27 Limited-Time Offer Bonus Pack",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4691150/header.jpg",
+      "image": "",
       "parent": "4356430",
       "store_visible": false,
-      "metadata_file": "4356430/DLCs/4691150.json"
+      "metadata_file": "4356430/DLCs/4691150.json",
+      "metadata_status": "appinfo"
     },
     "4691180": {
       "appid": "4691180",
       "name": "NBA 2K27 Deluxe Bonus",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4691180/header.jpg",
+      "image": "",
       "parent": "4356430",
       "store_visible": false,
-      "metadata_file": "4356430/DLCs/4691180.json"
+      "metadata_file": "4356430/DLCs/4691180.json",
+      "metadata_status": "appinfo"
     },
     "4691190": {
       "appid": "4691190",
       "name": "NBA 2K27 Ultra Bonus",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4691190/header.jpg",
+      "image": "",
       "parent": "4356430",
       "store_visible": false,
-      "metadata_file": "4356430/DLCs/4691190.json"
+      "metadata_file": "4356430/DLCs/4691190.json",
+      "metadata_status": "appinfo"
     },
     "4841760": {
       "appid": "4841760",
       "name": "AppID 4841760",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4841760/header.jpg",
+      "image": "",
       "parent": "4356430",
       "store_visible": false,
-      "metadata_file": ""
+      "metadata_file": "4356430/DLCs/4841760.json",
+      "metadata_status": "parent_appinfo"
     },
     "4996840": {
       "appid": "4996840",
@@ -7232,6 +7246,14 @@
       "full_appinfo": 7,
       "steam_store": 0,
       "parent_appinfo": 0,
+      "missing_files": []
+    },
+    "4356430": {
+      "discovered": 14,
+      "stored": 14,
+      "full_appinfo": 13,
+      "steam_store": 0,
+      "parent_appinfo": 1,
       "missing_files": []
     }
   }
