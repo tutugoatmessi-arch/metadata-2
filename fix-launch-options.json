@@ -11,6 +11,12 @@
       "exe": "platform/steam/PBZ.exe"
     }
   ],
+  "1451190": [
+    {
+      "name": "Chơi offline",
+      "exe": "Undisputed launcher.exe"
+    }
+  ],
   "1245620": [
     {
       "name": "Chơi offline + Việt hóa",
