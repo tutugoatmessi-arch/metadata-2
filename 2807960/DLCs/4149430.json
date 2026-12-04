@@ -1,0 +1,158 @@
+{
+  "_change_number": 33912694,
+  "_missing_token": false,
+  "_sha": "970fb3283e510cdb4b6113e81f0eb2752ef15e1b",
+  "_size": 4671,
+  "appid": "4149430",
+  "common": {
+    "associations": {
+      "0": {
+        "name": "Battlefield Studios",
+        "type": "developer"
+      }
+    },
+    "category": {
+      "category_1": "1",
+      "category_2": "1",
+      "category_22": "1",
+      "category_23": "1",
+      "category_27": "1",
+      "category_28": "1",
+      "category_35": "1",
+      "category_36": "1",
+      "category_45": "1",
+      "category_46": "1",
+      "category_49": "1",
+      "category_55": "1",
+      "category_57": "1",
+      "category_58": "1",
+      "category_61": "1",
+      "category_65": "1",
+      "category_66": "1",
+      "category_67": "1",
+      "category_68": "1",
+      "category_69": "1",
+      "category_70": "1",
+      "category_72": "1",
+      "category_73": "1",
+      "category_74": "1",
+      "category_75": "1",
+      "category_78": "1"
+    },
+    "controller_support": "full",
+    "exfgls": "9",
+    "gameid": "4149430",
+    "genres": {
+      "0": "1"
+    },
+    "header_image": {
+      "english": "8f45cd1f2083fae6f29c9bfa1cf986bd600698cc/header.jpg"
+    },
+    "name": "Season 2 Battlefield Pro Content - Battlefield™ 6 and REDSEC",
+    "name_localized": {
+      "brazilian": "Conteúdo da Temporada 2 do Battlefield Pro – Battlefield™ 6 e REDSEC",
+      "czech": "Obsah 2. sezóny Battlefield Pro – Battlefield™ 6 a REDSEC",
+      "danish": "Season 2 Battlefield Pro-indhold – Battlefield™ 6 og REDSEC",
+      "dutch": "Season 2 Battlefield Pro-content - Battlefield™ 6 en REDSEC",
+      "english": "Season 2 Battlefield Pro Content - Battlefield™ 6 and REDSEC",
+      "finnish": "Season 2 Battlefield Pro -sisältö – Battlefield™ 6 ja REDSEC",
+      "french": "Contenu Battlefield Pro Saison 2 – Battlefield™ 6 et REDSEC",
+      "german": "Season 2 Battlefield Pro – Battlefield™ 6 und REDSEC",
+      "italian": "Contenuti Battlefield Pro Stagione 2 - Battlefield™ 6 e REDSEC",
+      "japanese": "シーズン2 Battlefieldプロ コンテンツ - 「Battlefield™ 6」 および REDSEC",
+      "koreana": "Season 2 Battlefield Pro 콘텐츠 - Battlefield™ 6 및 REDSEC",
+      "latam": "Contenido de Battlefield Pro de la temporada 2 - Battlefield™ 6 y REDSEC",
+      "norwegian": "Sesong 2 Battlefield Pro-innhold – Battlefield™ 6 og REDSEC",
+      "polish": "Zawartość sezonu 2. Battlefield Pro – Battlefield™ 6 i REDSEC",
+      "portuguese": "Conteúdo Battlefield Pro da Temporada 2 - Battlefield™ 6 e REDSEC",
+      "russian": "Сезон 2 Battlefield Pro - Battlefield™ 6 и REDSEC",
+      "schinese": "第 2 赛季战地 Pro 内容 - 《战地风云™ 6》及禁区冲突",
+      "spanish": "Contenido de Battlefield Pro de la temporada 2 - Battlefield™ 6 y REDSEC",
+      "swedish": "Season 2 Battlefield Pro-innehåll – Battlefield™ 6 och REDSEC",
+      "tchinese": "賽季 2 戰地風雲 Pro 內容 -《戰地風雲™ 6》與《禁區衝突》",
+      "thai": "คอนเทนต์ Battlefield Pro ซีซั่น 2 - Battlefield™ 6 และ REDSEC",
+      "turkish": "2. Sezon Battlefield Pro İçerikleri - Battlefield™ 6 ve REDSEC",
+      "ukrainian": "Вміст Battlefield Pro сезону 2 — Battlefield™ 6 і REDSEC"
+    },
+    "parent": "2807960",
+    "primary_genre": "1",
+    "releasestate": "released",
+    "small_capsule": {
+      "english": "cbdaf2c3a10c1bb09d28d26a1b3c2261806e81cf/capsule_231x87.jpg"
+    },
+    "store_asset_mtime": "1769807800",
+    "supported_languages": {
+      "arabic": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "brazilian": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "english": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "french": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "german": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "italian": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "japanese": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "koreana": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "latam": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "polish": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "schinese": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "spanish": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "tchinese": {
+        "subtitles": "true",
+        "supported": "true"
+      }
+    },
+    "type": "DLC"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "developer": "Battlefield Studios",
+    "dlcforappid": "2807960",
+    "homepage": "https://www.ea.com/games/battlefield/battlefield-6",
+    "mustownapptopurchase": "2807960"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "_change_number": 39782509,
+  "_missing_token": false,
+  "_sha": "2325145e8fe418df318face80abaff0f6d78cbac",
+  "_size": 1920,
+  "appid": "3574350",
+  "common": {
+    "app_retired_publisher_request": "1",
+    "associations": {},
+    "exfgls": "9",
+    "gameid": "3574350",
+    "header_image": {
+      "english": "b732689063882781519347dd0543fd84644fe73f/header.jpg"
+    },
+    "name": "Battlefield™ 6 - Phantom Pack",
+    "name_localized": {
+      "brazilian": "Battlefield™ 6 - Pacote Phantom",
+      "czech": "Balíček Battlefield™ 6 –⁠⁠⁠⁠⁠⁠ balíček Phantom",
+      "danish": "Battlefield™ 6 – Phantom Pack",
+      "dutch": "Battlefield™ 6 - Phantom Pack",
+      "english": "Battlefield™ 6 - Phantom Pack",
+      "finnish": "Battlefield™ 6 – Phantom Pack",
+      "french": "Battlefield™ 6 - Pack Phantom",
+      "german": "Battlefield™ 6 – Phantom-Pack",
+      "italian": "Battlefield™ 6 - Pacchetto Phantom",
+      "japanese": "Battlefield™ 6 - ファントムパック",
+      "koreana": "Battlefield™ 6 - Phantom 팩",
+      "latam": "Battlefield™ 6: Pack Phantom",
+      "norwegian": "Battlefield™ 6 – Phantom-pakke",
+      "polish": "Battlefield™ 6 – pakiet „Phantom”",
+      "portuguese": "Battlefield™ 6 - Phantom Pack",
+      "russian": "Battlefield™ 6: набор «Фантом»",
+      "schinese": "《战地风云™ 6》- 魅影组合包",
+      "spanish": "Battlefield™ 6 - Pack Phantom",
+      "swedish": "Battlefield™ 6 – Phantom Pack",
+      "tchinese": "《戰地風雲™ 6》：魅影組合包",
+      "thai": "Battlefield™ 6 - Phantom Pack",
+      "turkish": "Battlefield™ 6 - Phantom Pack",
+      "ukrainian": "Battlefield™ 6 — Phantom Pack"
+    },
+    "osarch": "",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "2807960",
+    "releasestate": "released",
+    "small_capsule": {
+      "english": "2817644d82cf37afe4cb9c9b4976432aa20afc9c/capsule_231x87.jpg"
+    },
+    "store_asset_mtime": "1760003309",
+    "store_tags": {},
+    "type": "DLC"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "2807960",
+    "mustownapptopurchase": "2807960"
+  }
+}

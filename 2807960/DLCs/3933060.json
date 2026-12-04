@@ -1,0 +1,48 @@
+{
+  "_change_number": 32325776,
+  "_missing_token": false,
+  "_sha": "2951d2b7734e5457a6e8a280c124fb2fc4a2bdd0",
+  "_size": 1518,
+  "appid": "3933060",
+  "common": {
+    "exfgls": "9",
+    "gameid": "3933060",
+    "name": "Lead the Way Pack - Content",
+    "name_localized": {
+      "brazilian": "Pacote Lidere o Caminho - Conteúdo",
+      "czech": "Balíček Lead the Way - obsah",
+      "danish": "Lead the Way Pack - Indhold",
+      "dutch": "Lead the Way Pack - Content",
+      "english": "Lead the Way Pack - Content",
+      "finnish": "Lead the Way Packin sisältö",
+      "french": "Pack Montrez le chemin - Contenu",
+      "german": "Weise-den-Weg-Pack – Inhalt",
+      "italian": "Pacchetto Fai strada - Contenuti",
+      "japanese": "先導者パック - コンテンツ",
+      "koreana": "선봉 팩 - 콘텐츠",
+      "latam": "Pack Lidera el camino - Contenido",
+      "norwegian": "Lead the Way-pakke – Innhold",
+      "polish": "Pakiet „Prowadź nas” - Zawartość",
+      "portuguese": "Pack Lead the Way - Conteúdo",
+      "russian": "Набор Lead the Way — Контент",
+      "schinese": "开路先锋组合包 - 内容",
+      "spanish": "Pack Liderar el camino - Contenido",
+      "swedish": "Lead the Way-paketet - Innehåll",
+      "tchinese": "開路先鋒組合包 - 內容",
+      "thai": "Lead the Way Pack - Content",
+      "turkish": "Lead the Way Paketi - İçerik",
+      "ukrainian": "Набір «Станьте лідером» — вміст"
+    },
+    "osarch": "",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "2807960",
+    "releasestate": "released",
+    "type": "DLC"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "2807960",
+    "mustownapptopurchase": "2807960"
+  }
+}

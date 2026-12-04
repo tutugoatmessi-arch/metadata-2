@@ -1,0 +1,48 @@
+{
+  "_change_number": 39211983,
+  "_missing_token": false,
+  "_sha": "78e70d3d55f333a709f0ff9224c640815d032d52",
+  "_size": 1268,
+  "appid": "3348420",
+  "common": {
+    "exfgls": "9",
+    "gameid": "3348420",
+    "name": "Battlefield™ REDSEC",
+    "name_localized": {
+      "brazilian": "Battlefield™ REDSEC",
+      "czech": "Battlefield™ REDSEC",
+      "danish": "Battlefield™ REDSEC",
+      "dutch": "Battlefield™ REDSEC",
+      "english": "Battlefield™ REDSEC",
+      "finnish": "Battlefield™ REDSEC",
+      "french": "Battlefield™ REDSEC",
+      "german": "Battlefield™ REDSEC",
+      "italian": "Battlefield™ REDSEC",
+      "japanese": "Battlefield™ REDSEC",
+      "koreana": "Battlefield™ REDSEC",
+      "latam": "Battlefield™ REDSEC",
+      "norwegian": "Battlefield™ REDSEC",
+      "polish": "Battlefield™ REDSEC",
+      "portuguese": "Battlefield™ REDSEC",
+      "russian": "Battlefield™ REDSEC",
+      "schinese": "战地风云™ 禁区冲突",
+      "spanish": "Battlefield™ REDSEC",
+      "swedish": "Battlefield™ REDSEC",
+      "tchinese": "戰地風雲™ 禁區衝突",
+      "thai": "Battlefield™ REDSEC",
+      "turkish": "Battlefield™ REDSEC",
+      "ukrainian": "Battlefield™ REDSEC"
+    },
+    "osarch": "",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "2807960",
+    "releasestate": "released",
+    "type": "DLC"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "2807960",
+    "mustownapptopurchase": "2807960"
+  }
+}

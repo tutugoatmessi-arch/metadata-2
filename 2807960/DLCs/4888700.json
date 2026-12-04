@@ -1,0 +1,206 @@
+{
+  "_change_number": 41436492,
+  "_missing_token": false,
+  "_sha": "b034acdecb2f6925a89762559630de3ff19745ec",
+  "_size": 5255,
+  "appid": "4888700",
+  "common": {
+    "associations": {
+      "0": {
+        "name": "Battlefield Studios",
+        "type": "developer"
+      },
+      "1": {
+        "name": "Electronic Arts",
+        "type": "publisher"
+      }
+    },
+    "category": {
+      "category_1": "1",
+      "category_2": "1",
+      "category_22": "1",
+      "category_23": "1",
+      "category_27": "1",
+      "category_28": "1",
+      "category_35": "1",
+      "category_36": "1",
+      "category_45": "1",
+      "category_46": "1",
+      "category_49": "1",
+      "category_55": "1",
+      "category_57": "1",
+      "category_58": "1",
+      "category_61": "1",
+      "category_65": "1",
+      "category_66": "1",
+      "category_67": "1",
+      "category_68": "1",
+      "category_69": "1",
+      "category_70": "1",
+      "category_72": "1",
+      "category_73": "1",
+      "category_74": "1",
+      "category_75": "1",
+      "category_78": "1"
+    },
+    "controller_support": "full",
+    "exfgls": "9",
+    "gameid": "4888700",
+    "genres": {
+      "0": "1"
+    },
+    "header_image": {
+      "english": "2260e7626393194720f605b51042005b857f5da4/header.jpg"
+    },
+    "library_assets": {
+      "library_capsule": "en"
+    },
+    "library_assets_full": {
+      "library_capsule": {
+        "image": {
+          "english": "36d1ab8244f3c3cb41ffa8b7c93318d810734c72/library_capsule.jpg"
+        },
+        "image2x": {
+          "english": "36d1ab8244f3c3cb41ffa8b7c93318d810734c72/library_capsule_2x.jpg"
+        }
+      }
+    },
+    "name": "Battlefield™ 6 - Game of the Year Upgrade",
+    "name_localized": {
+      "brazilian": "Battlefield™ 6 - Melhore para a Edição Game of the Year",
+      "czech": "Battlefield™ 6 – Game of the Year Upgrade",
+      "danish": "Battlefield™ 6 – Game of the Year Upgrade",
+      "dutch": "Battlefield™ 6 - Game of the Year Upgrade",
+      "english": "Battlefield™ 6 - Game of the Year Upgrade",
+      "finnish": "Battlefield™ 6 – Game of the Year Upgrade",
+      "french": "Battlefield™ 6 - Jeu de l'année : mise à niveau",
+      "german": "Battlefield™ 6 – Game of the Year-Upgrade",
+      "italian": "Battlefield™ 6 - Game of the Year Upgrade",
+      "japanese": "Battlefield™ 6 - Game of the Year アップグレード",
+      "koreana": "Battlefield™ 6 - Game of the Year Upgrade",
+      "latam": "Battlefield™ 6 - Game of the Year Upgrade",
+      "norwegian": "Battlefield™ 6 - Game of the Year Upgrade",
+      "polish": "Battlefield™ 6 – ulepszenie do Edycji Gry Roku",
+      "portuguese": "Battlefield™ 6 – Atualização Game of the Year",
+      "russian": "Battlefield™ 6 - Улучшение до издания Game of the Year",
+      "schinese": "《战地风云™ 6》——年度最佳游戏升级",
+      "spanish": "Battlefield™ 6 - Mejora Game of the Year",
+      "swedish": "Battlefield™ 6 – Game of the Year-uppgradring",
+      "tchinese": "《戰地風雲™ 6》- 年度最佳遊戲升級",
+      "thai": "ชุดอัปเกรดของ Battlefield™ 6 - Game of the Year",
+      "turkish": "Battlefield™ 6 - Game of the Year Yükseltmesi",
+      "ukrainian": "Battlefield™ 6 — Game of the Year Upgrade"
+    },
+    "osarch": "",
+    "oscpu": "",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "2807960",
+    "primary_genre": "1",
+    "releasestate": "released",
+    "review_percentage": "77",
+    "review_score": "6",
+    "small_capsule": {
+      "english": "46ef3e693bb0a66b3ed0e8417cc7853cd0cb439e/capsule_231x87.jpg"
+    },
+    "steam_release_date": "1791903603",
+    "store_asset_mtime": "1791814933",
+    "store_screenshot": "477c575d7880af6de2dac0622613c9f5d6930aec/ss_477c575d7880af6de2dac0622613c9f5d6930aec.jpg",
+    "store_tags": {
+      "0": "3859",
+      "1": "1663",
+      "10": "4175",
+      "11": "1708",
+      "12": "3965",
+      "13": "5363",
+      "14": "1775",
+      "15": "4667",
+      "16": "1685",
+      "17": "7926",
+      "18": "4166",
+      "19": "3810",
+      "2": "19",
+      "3": "4168",
+      "4": "1774",
+      "5": "4182",
+      "6": "1678",
+      "7": "5673",
+      "8": "3993",
+      "9": "176981"
+    },
+    "supported_languages": {
+      "arabic": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "brazilian": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "english": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "french": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "german": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "italian": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "japanese": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "koreana": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "latam": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "polish": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "schinese": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "spanish": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "tchinese": {
+        "subtitles": "true",
+        "supported": "true"
+      }
+    },
+    "type": "DLC"
+  },
+  "extended": {
+    "developer": "Battlefield Studios",
+    "dlcavailableonstore": "1",
+    "dlcforappid": "2807960",
+    "homepage": "https://www.ea.com/games/battlefield/battlefield-6",
+    "mustownapptopurchase": "2807960",
+    "publisher": "Electronic Arts"
+  }
+}

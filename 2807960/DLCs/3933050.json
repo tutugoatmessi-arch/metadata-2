@@ -1,0 +1,48 @@
+{
+  "_change_number": 32325776,
+  "_missing_token": false,
+  "_sha": "baf51e7c691146ee489c85c6d912b6c71c1e2891",
+  "_size": 2063,
+  "appid": "3933050",
+  "common": {
+    "exfgls": "9",
+    "gameid": "3933050",
+    "name": "Lead the Way Pack - XP Boost & Tier Skip",
+    "name_localized": {
+      "brazilian": "Pacote Lidere o Caminho - Reforço de EXP. e Salto de Nível",
+      "czech": "Balíček Lead the Way - Zkušenostní bonus a přeskočení úrovně",
+      "danish": "Lead the Way Pack - XP-boost & niveauspring",
+      "dutch": "Lead the Way Pack - XP Boost & Tier Skip",
+      "english": "Lead the Way Pack - XP Boost & Tier Skip",
+      "finnish": "Lead the Way Pack – XP-tehoste ja tason ohitus",
+      "french": "Pack Montrez le chemin - Bonus d'EXP et saut de palier",
+      "german": "Weise-den-Weg-Pack – XP-Boost & Rangübersprung",
+      "italian": "Pacchetto Fai strada - Plus XP e salto di livello",
+      "japanese": "先導者パック - XPブースト & グレードスキップ",
+      "koreana": "선봉 팩 - XP 부스트 & 티어 넘기기",
+      "latam": "Pack Lidera el camino - Potenciador de XP y salto de nivel",
+      "norwegian": "Lead the Way-pakke – XP Boost og nivåhopp",
+      "polish": "Pakiet „Prowadź nas” - Premia do PD i pominięcie poziomu",
+      "portuguese": "Pack Lead the Way - Melhoria de XP e Salto de Nível",
+      "russian": "Набор Lead the Way — Усилитель опыта и пропуск уровня",
+      "schinese": "开路先锋组合包 - 经验值加成和跳级",
+      "spanish": "Pack Liderar el camino - Refuerzo de XP y salto de nivel",
+      "swedish": "Lead the Way-paketet - XP-boost & nivåhopp",
+      "tchinese": "開路先鋒組合包 - 經驗值加成與層級跳級",
+      "thai": "Lead the Way Pack - XP Boost และ Tier Skip",
+      "turkish": "Lead the Way Paketi - XP Takviyesi ve Kademe Atlama",
+      "ukrainian": "Набір «Станьте лідером» — додатковий досвід і пропуск рівня"
+    },
+    "osarch": "",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "2807960",
+    "releasestate": "released",
+    "type": "DLC"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "2807960",
+    "mustownapptopurchase": "2807960"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "_change_number": 31955461,
+  "_missing_token": false,
+  "_sha": "1ba804ee65eb6cd450c4da29cc971758a67b6cfe",
+  "_size": 1598,
+  "appid": "3574500",
+  "common": {
+    "exfgls": "9",
+    "gameid": "3574500",
+    "name": "Battlefield™ 6 - Tombstone Pack",
+    "name_localized": {
+      "brazilian": "Battlefield™ 6 - Pacote Lápide",
+      "czech": "Battlefield™ 6 –⁠⁠⁠⁠⁠⁠ balíček Tombstone",
+      "danish": "Battlefield™ 6 – Tombstone Pack",
+      "dutch": "Battlefield™ 6 - Tombstone Pack",
+      "finnish": "Battlefield™ 6 – Tombstone Pack",
+      "french": "Battlefield™ 6 - Pack Pierre tombale",
+      "german": "Battlefield™ 6 – Tombstone-Pack",
+      "italian": "Battlefield™ 6 - Pacchetto Tombstone",
+      "japanese": "Battlefield™ 6 - トゥームストーンパック",
+      "koreana": "Battlefield™ 6 - 툼스톤 팩",
+      "latam": "Battlefield™ 6: Pack Tombstone",
+      "norwegian": "Battlefield™ 6 – Tombstone-pakke",
+      "polish": "Battlefield™ 6 – pakiet „Grabarz”",
+      "portuguese": "Battlefield™ 6 - Tombstone Pack",
+      "russian": "Battlefield™ 6: набор «Могильщик»",
+      "schinese": "《战地风云™ 6》- 墓碑组合包",
+      "spanish": "Battlefield™ 6 - Pack Tombstone",
+      "swedish": "Battlefield™ 6 – Tombstone Pack",
+      "tchinese": "《戰地風雲™ 6》：墓碑組合包",
+      "thai": "Battlefield™ 6 - Tombstone Pack",
+      "turkish": "Battlefield™ 6 - Tombstone Pack",
+      "ukrainian": "Battlefield™ 6 — Tombstone Pack"
+    },
+    "osarch": "",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "2807960",
+    "releasestate": "released",
+    "type": "DLC"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "2807960",
+    "mustownapptopurchase": "2807960"
+  }
+}

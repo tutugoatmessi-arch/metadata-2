@@ -1,0 +1,206 @@
+{
+  "_change_number": 41727317,
+  "_missing_token": false,
+  "_sha": "32d67785dabe71954fa0fb2db89c9cc1c1b3722e",
+  "_size": 5419,
+  "appid": "4888690",
+  "common": {
+    "associations": {
+      "0": {
+        "name": "Battlefield Studios",
+        "type": "developer"
+      },
+      "1": {
+        "name": "Electronic Arts",
+        "type": "publisher"
+      }
+    },
+    "category": {
+      "category_1": "1",
+      "category_2": "1",
+      "category_22": "1",
+      "category_23": "1",
+      "category_27": "1",
+      "category_28": "1",
+      "category_35": "1",
+      "category_36": "1",
+      "category_45": "1",
+      "category_46": "1",
+      "category_49": "1",
+      "category_55": "1",
+      "category_57": "1",
+      "category_58": "1",
+      "category_61": "1",
+      "category_65": "1",
+      "category_66": "1",
+      "category_67": "1",
+      "category_68": "1",
+      "category_69": "1",
+      "category_70": "1",
+      "category_72": "1",
+      "category_73": "1",
+      "category_74": "1",
+      "category_75": "1",
+      "category_78": "1"
+    },
+    "controller_support": "full",
+    "exfgls": "9",
+    "gameid": "4888690",
+    "genres": {
+      "0": "1"
+    },
+    "header_image": {
+      "english": "7e257ce5b9a547e3b9b3fa49b3834ebdaa401b8c/header.jpg"
+    },
+    "library_assets": {
+      "library_capsule": "en"
+    },
+    "library_assets_full": {
+      "library_capsule": {
+        "image": {
+          "english": "9bcc55704090e7c50d5364ebb49af69b36e2e74f/library_capsule.jpg"
+        },
+        "image2x": {
+          "english": "9bcc55704090e7c50d5364ebb49af69b36e2e74f/library_capsule_2x.jpg"
+        }
+      }
+    },
+    "name": "Ultimate Shortcut Kit - Battlefield™ 6 and REDSEC",
+    "name_localized": {
+      "brazilian": "Kit Definitivo - Battlefield™ 6 e REDSEC",
+      "czech": "Urychlovací balíček Ultimate – Battlefield™ 6 a REDSEC",
+      "danish": "Ultimate Shortcut Kit – Battlefield™ 6 og REDSEC",
+      "dutch": "Ultimate Shortcut Kit - Battlefield™ 6 en REDSEC",
+      "english": "Ultimate Shortcut Kit - Battlefield™ 6 and REDSEC",
+      "finnish": "Ultimate Shortcut Kit – Battlefield™ 6 ja REDSEC",
+      "french": "Kit d'améliorations ultime - Battlefield™ 6 et REDSEC",
+      "german": "Ultimatives Shortcut-Kit – Battlefield™ 6 und REDSEC",
+      "italian": "Kit rapido Supremo - Battlefield™ 6 e REDSEC",
+      "japanese": "アルティメットショートカットキット - Battlefield™ 6とREDSEC",
+      "koreana": "얼티밋 숏컷 키트 - Battlefield™ 6 및 REDSEC",
+      "latam": "Kit de atajos definitivo - Battlefield™ 6 y REDSEC",
+      "norwegian": "Ultimate Shortcut-sett – Battlefield™ 6 og REDSEC",
+      "polish": "Kompletny zestaw wyposażenia – Battlefield™ 6 i REDSEC",
+      "portuguese": "Ultimate Shortcut Kit - Battlefield™ 6 e REDSEC",
+      "russian": "Полный набор — Battlefield™ 6 и REDSEC",
+      "schinese": "终极捷径包——《战地风云™ 6》和禁区冲突",
+      "spanish": "Kit de atajos definitivo - Battlefield™ 6 y REDSEC",
+      "swedish": "Ultimate Shortcut Kit – Battlefield™ 6 och REDSEC",
+      "tchinese": "終極捷徑套組 —《戰地風雲™ 6》與《禁區衝突》",
+      "thai": "Ultimate Shortcut Kit - Battlefield™ 6 และ REDSEC",
+      "turkish": "Ultimate Kısayol Kiti - Battlefield™ 6 ve REDSEC",
+      "ukrainian": "Абсолютний набір швидкого доступу — Battlefield™ 6 і REDSEC"
+    },
+    "osarch": "",
+    "oscpu": "",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "2807960",
+    "primary_genre": "1",
+    "releasestate": "released",
+    "review_percentage": "13",
+    "review_score": "3",
+    "small_capsule": {
+      "english": "b1159695b0e46c90fb73eff9401172b1e6d4c1fa/capsule_231x87.jpg"
+    },
+    "steam_release_date": "1791903716",
+    "store_asset_mtime": "1791814058",
+    "store_screenshot": "7d609c3da4a6695369c5fa3085bdc4ca0fdb687e/ss_7d609c3da4a6695369c5fa3085bdc4ca0fdb687e.jpg",
+    "store_tags": {
+      "0": "3859",
+      "1": "1663",
+      "10": "4175",
+      "11": "1708",
+      "12": "3965",
+      "13": "5363",
+      "14": "1775",
+      "15": "4667",
+      "16": "1685",
+      "17": "7926",
+      "18": "4166",
+      "19": "3810",
+      "2": "19",
+      "3": "4168",
+      "4": "1774",
+      "5": "4182",
+      "6": "1678",
+      "7": "5673",
+      "8": "3993",
+      "9": "176981"
+    },
+    "supported_languages": {
+      "arabic": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "brazilian": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "english": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "french": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "german": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "italian": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "japanese": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "koreana": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "latam": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "polish": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "schinese": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "spanish": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "tchinese": {
+        "subtitles": "true",
+        "supported": "true"
+      }
+    },
+    "type": "DLC"
+  },
+  "extended": {
+    "developer": "Battlefield Studios",
+    "dlcavailableonstore": "1",
+    "dlcforappid": "2807960",
+    "homepage": "https://www.ea.com/games/battlefield/battlefield-6",
+    "mustownapptopurchase": "2807960",
+    "publisher": "Electronic Arts"
+  }
+}

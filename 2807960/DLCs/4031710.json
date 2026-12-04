@@ -1,0 +1,47 @@
+{
+  "_change_number": 39739599,
+  "_missing_token": false,
+  "_sha": "612fd622f749ec49b60cb63f9fc8b193c7d7dd1f",
+  "_size": 1727,
+  "appid": "4031710",
+  "common": {
+    "exfgls": "9",
+    "gameid": "4031710",
+    "name": "Battlefield™ 6  Standard Edition Marker",
+    "name_localized": {
+      "brazilian": "Marcador do Battlefield™ 6 Edição Standard",
+      "czech": "Battlefield™ 6 Standard Edition Marker",
+      "danish": "Battlefield™ 6 – Standard Edition Markør",
+      "dutch": "Battlefield™ 6 Standard Edition Marker",
+      "finnish": "Battlefield™ 6 Standard Edition Marker",
+      "french": "Marqueur Battlefield™ 6 Édition Standard",
+      "german": "Battlefield™ 6 Standard Edition-Marker",
+      "italian": "Marker di Battlefield™ 6 Standard Edition",
+      "japanese": "Battlefield™ 6 スタンダードエディションマーカー",
+      "koreana": "Battlefield™ 6 Standard Edition 마커",
+      "latam": "Standard ",
+      "norwegian": "Battlefield™ 6 Standard Edition-markør",
+      "polish": "Znacznik Battlefield™ 6 – Edycja Standardowa",
+      "portuguese": "Marcador Battlefield™ 6 Standard Edition",
+      "russian": "Отметка Battlefield™ 6 — стандартное издание",
+      "schinese": "《战地风云™ 6》标准版标记",
+      "spanish": "Marcador de Battlefield™ 6 Standard Edition",
+      "swedish": "Battlefield™ 6 Standard Edition Marker",
+      "tchinese": "《戰地風雲™ 6》標準版標記",
+      "thai": "Battlefield™ 6  Standard Edition Marker",
+      "turkish": "Battlefield™ 6 Standart Edition İşareti",
+      "ukrainian": "Маркер для Battlefield™ 6 Standard Edition"
+    },
+    "osarch": "",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "2807960",
+    "releasestate": "released",
+    "type": "DLC"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "2807960",
+    "mustownapptopurchase": "2807960"
+  }
+}

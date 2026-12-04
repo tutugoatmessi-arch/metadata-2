@@ -1,0 +1,197 @@
+{
+  "_change_number": 33883444,
+  "_missing_token": false,
+  "_sha": "960588804c80f3bb0392640631cd3698c7626614",
+  "_size": 5146,
+  "appid": "3933020",
+  "common": {
+    "app_retired_publisher_request": "1",
+    "associations": {
+      "0": {
+        "name": "Battlefield Studios",
+        "type": "developer"
+      },
+      "1": {
+        "name": "Electronic Arts",
+        "type": "publisher"
+      }
+    },
+    "category": {
+      "category_1": "1",
+      "category_2": "1",
+      "category_22": "1",
+      "category_23": "1",
+      "category_27": "1",
+      "category_28": "1",
+      "category_35": "1",
+      "category_36": "1",
+      "category_49": "1",
+      "category_55": "1",
+      "category_57": "1",
+      "category_58": "1",
+      "category_61": "1"
+    },
+    "controller_support": "full",
+    "controllertagwizard": "1",
+    "exfgls": "9",
+    "gameid": "3933020",
+    "genres": {
+      "0": "1"
+    },
+    "header_image": {
+      "english": "7b1a068e5fc357ecac93be9751a8ba468e1c0b13/header.jpg"
+    },
+    "library_assets": {
+      "library_capsule": "en"
+    },
+    "library_assets_full": {
+      "library_capsule": {
+        "image": {
+          "english": "8831cb9edc7e7e8ba20797404d9fe6876a65bd76/library_capsule.jpg"
+        },
+        "image2x": {
+          "english": "8831cb9edc7e7e8ba20797404d9fe6876a65bd76/library_capsule_2x.jpg"
+        }
+      }
+    },
+    "name": "Rogue Ops Pack - Battlefield™ 6 and REDSEC",
+    "name_localized": {
+      "brazilian": "Pacote Operações Rebelde - Battlefield™ 6 e REDSEC",
+      "czech": "Balíček Rogue Ops –⁠ Battlefield™ 6 a REDSEC",
+      "danish": "Rogue Ops Pack - Battlefield™ 6 og REDSEC",
+      "dutch": "Rogue Ops Pack - Battlefield™ 6 and REDSEC",
+      "english": "Rogue Ops Pack - Battlefield™ 6 and REDSEC",
+      "finnish": "Rogue Ops Pack – Battlefield™ 6 ja REDSEC",
+      "french": "Pack Opérations rebelles - Battlefield™ 6 & REDSEC",
+      "german": "Unautorisierte-Operationen-Pack - Battlefield™ 6 und REDSEC",
+      "italian": "Pacchetto Operazioni canaglia - Battlefield™ 6 e REDSEC",
+      "japanese": "ローグ作戦パック - Battlefield™ 6とREDSEC",
+      "koreana": "로그 작전 팩 - Battlefield™ 6 및 REDSEC",
+      "latam": "Pack Operaciones rebeldes - Battlefield™ 6 y REDSEC",
+      "norwegian": "Rogue Ops-pakke – Battlefield™ 6 og REDSEC",
+      "polish": "Pakiet „Niezależne ope.” – Battlefield™ 6 i REDSEC",
+      "portuguese": "Pacote Rogue Ops - Battlefield™ 6 e REDSEC",
+      "russian": "Набор Rogue Ops — Battlefield™ 6 и REDSEC",
+      "schinese": "潜入行动组合包——《战地风云™ 6》和禁区冲突",
+      "spanish": "Pack de operaciones rebeldes - Battlefield™ 6 y REDSEC",
+      "swedish": "Rogue Ops Pack - Battlefield™ 6 och REDSEC",
+      "tchinese": "《戰地風雲™ 6》與《禁區衝突》：潛伏行動組合包",
+      "thai": "Rogue Ops Pack - Battlefield™ 6 และ REDSEC",
+      "turkish": "Rogue Ops Paketi - Battlefield™ 6 ve REDSEC",
+      "ukrainian": "Набір «Таємні операції» — Battlefield™ 6 і REDSEC"
+    },
+    "osarch": "",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "2807960",
+    "primary_genre": "1",
+    "releasestate": "released",
+    "review_percentage": "47",
+    "review_score": "5",
+    "small_capsule": {
+      "english": "09fb4f038b76fbc015abb6ee9d8c6b55b2912d26/capsule_231x87.jpg"
+    },
+    "steam_release_date": "1761663521",
+    "store_asset_mtime": "1762197568",
+    "store_screenshot": "fdea276392e6a0c10e5357c9412e00ab88303561/ss_fdea276392e6a0c10e5357c9412e00ab88303561.jpg",
+    "store_tags": {
+      "0": "19",
+      "1": "1663",
+      "10": "3993",
+      "11": "1708",
+      "12": "5363",
+      "13": "176981",
+      "14": "4166",
+      "15": "4667",
+      "16": "1775",
+      "17": "1685",
+      "18": "3810",
+      "19": "9551",
+      "2": "3859",
+      "3": "1678",
+      "4": "4168",
+      "5": "4182",
+      "6": "1774",
+      "7": "5673",
+      "8": "3965",
+      "9": "4175"
+    },
+    "supported_languages": {
+      "arabic": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "brazilian": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "english": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "french": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "german": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "italian": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "japanese": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "koreana": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "latam": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "polish": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "schinese": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "spanish": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "tchinese": {
+        "subtitles": "true",
+        "supported": "true"
+      }
+    },
+    "type": "DLC"
+  },
+  "extended": {
+    "additionalcontentforapps": {
+      "3028330": "1"
+    },
+    "developer": "Battlefield Studios",
+    "dlcavailableonstore": "1",
+    "dlcforappid": "2807960",
+    "homepage": "https://www.ea.com/games/battlefield/battlefield-6",
+    "mustownapptopurchase": "2807960",
+    "publisher": "Electronic Arts"
+  }
+}

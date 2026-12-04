@@ -1,0 +1,206 @@
+{
+  "_change_number": 35813746,
+  "_missing_token": false,
+  "_sha": "91ae998772e6241abdeb86399f2bc55b856a8cdb",
+  "_size": 5433,
+  "appid": "4149410",
+  "common": {
+    "app_retired_publisher_request": "1",
+    "associations": {
+      "0": {
+        "name": "Battlefield Studios",
+        "type": "developer"
+      },
+      "1": {
+        "name": "Electronic Arts",
+        "type": "publisher"
+      }
+    },
+    "category": {
+      "category_1": "1",
+      "category_2": "1",
+      "category_22": "1",
+      "category_23": "1",
+      "category_27": "1",
+      "category_28": "1",
+      "category_35": "1",
+      "category_36": "1",
+      "category_45": "1",
+      "category_46": "1",
+      "category_49": "1",
+      "category_55": "1",
+      "category_57": "1",
+      "category_58": "1",
+      "category_61": "1",
+      "category_65": "1",
+      "category_66": "1",
+      "category_67": "1",
+      "category_68": "1",
+      "category_69": "1",
+      "category_70": "1",
+      "category_72": "1",
+      "category_73": "1",
+      "category_74": "1",
+      "category_75": "1",
+      "category_78": "1"
+    },
+    "controller_support": "full",
+    "exfgls": "9",
+    "gameid": "4149410",
+    "genres": {
+      "0": "1"
+    },
+    "header_image": {
+      "english": "d2353b8f0eedd943da8fccdc3ccf1087ec0c118a/header.jpg"
+    },
+    "library_assets": {
+      "library_capsule": "en"
+    },
+    "library_assets_full": {
+      "library_capsule": {
+        "image": {
+          "english": "cf281905bae831ed83dfcc7bd0fa2db70bbfb893/library_capsule.jpg"
+        },
+        "image2x": {
+          "english": "cf281905bae831ed83dfcc7bd0fa2db70bbfb893/library_capsule_2x.jpg"
+        }
+      }
+    },
+    "name": "Season 2 Battlefield Pro - Battlefield™ 6 and REDSEC",
+    "name_localized": {
+      "brazilian": "Battlefield Pro Temporada 2 - Battlefield™ 6 e REDSEC",
+      "czech": "2. sezóna Battlefield Pro - Battlefield™ 6 a REDSEC",
+      "danish": "Season 2 Battlefield Pro - Battlefield™ 6 og REDSEC",
+      "dutch": "Season 2 Battlefield Pro - Battlefield™ 6 en REDSEC",
+      "english": "Season 2 Battlefield Pro - Battlefield™ 6 and REDSEC",
+      "finnish": "Season 2 Battlefield Pro – Battlefield™ 6 ja REDSEC",
+      "french": "Battlefield Pro saison 2 - Battlefield™ 6 et REDSEC",
+      "german": "Season 2 – Battlefield Pro - Battlefield™ 6 und REDSEC",
+      "italian": "Battlefield Pro Stagione 2 - Battlefield™ 6 e REDSEC",
+      "japanese": "シーズン2 Battlefieldプロ - Battlefield™ 6とREDSEC",
+      "koreana": "시즌 2 Battlefield Pro - Battlefield™ 6 및 REDSEC",
+      "latam": "Temporada 2 Battlefield Pro - Battlefield™ 6 y REDSEC",
+      "norwegian": "Sesong 2 Battlefield Pro - Battlefield™ 6 og REDSEC",
+      "polish": "Sezon 2. Battlefield Pro - Battlefield™ 6 i REDSEC",
+      "portuguese": "Temporada 2 Battlefield Pro - Battlefield™ 6 e REDSEC",
+      "russian": "Сезон 2 Battlefield Pro - Battlefield™ 6 и REDSEC",
+      "schinese": "第 2 赛季战地 Pro——《战地风云™ 6》和禁区冲突",
+      "spanish": "Temporada 2 Battlefield Pro - Battlefield™ 6 y REDSEC",
+      "swedish": "Season 2 Battlefield Pro - Battlefield™ 6 och REDSEC",
+      "tchinese": "賽季 2 戰地風雲 Pro - 戰地風雲™ 6 與禁區衝突",
+      "thai": "Season 2 Battlefield Pro - Battlefield™ 6 และ REDSEC",
+      "turkish": "2. Sezon Battlefield Pro - Battlefield™ 6 ve REDSEC",
+      "ukrainian": "Battlefield Pro сезону 2— Battlefield™ 6 і REDSEC"
+    },
+    "osarch": "",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "2807960",
+    "primary_genre": "1",
+    "releasestate": "released",
+    "review_percentage": "55",
+    "review_score": "5",
+    "small_capsule": {
+      "english": "fb637d364812ff7ea40f98d3942ffaa8c391d439/capsule_231x87.jpg"
+    },
+    "steam_release_date": "1771318860",
+    "store_asset_mtime": "1771363824",
+    "store_screenshot": "97e866735cc6db58759d9c746c5e26b4d13ea196/ss_97e866735cc6db58759d9c746c5e26b4d13ea196.jpg",
+    "store_tags": {
+      "0": "3859",
+      "1": "1663",
+      "10": "4175",
+      "11": "1708",
+      "12": "176981",
+      "13": "5363",
+      "14": "1775",
+      "15": "7926",
+      "16": "4667",
+      "17": "4166",
+      "18": "1685",
+      "19": "3810",
+      "2": "19",
+      "3": "4168",
+      "4": "4182",
+      "5": "1774",
+      "6": "1678",
+      "7": "5673",
+      "8": "3993",
+      "9": "3965"
+    },
+    "supported_languages": {
+      "arabic": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "brazilian": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "english": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "french": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "german": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "italian": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "japanese": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "koreana": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "latam": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "polish": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "schinese": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "spanish": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "tchinese": {
+        "subtitles": "true",
+        "supported": "true"
+      }
+    },
+    "type": "DLC"
+  },
+  "extended": {
+    "developer": "Battlefield Studios",
+    "dlcavailableonstore": "1",
+    "dlcforappid": "2807960",
+    "homepage": "https://www.ea.com/games/battlefield/battlefield-6",
+    "mustownapptopurchase": "2807960",
+    "publisher": "Electronic Arts"
+  }
+}

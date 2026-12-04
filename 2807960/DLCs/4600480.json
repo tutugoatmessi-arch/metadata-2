@@ -1,0 +1,49 @@
+{
+  "_change_number": 37094523,
+  "_missing_token": false,
+  "_sha": "f46110a589be6ebcb04c652fd7273e67136cdf11",
+  "_size": 2788,
+  "appid": "4600480",
+  "common": {
+    "exfgls": "9",
+    "gameid": "4600480",
+    "name": "Season 4 Battlefield Pro - Battlefield™ 6 and REDSEC Pre-Purchase Bonus",
+    "name_localized": {
+      "brazilian": "Battlefield Pro da Temporada 4 - Bônus de compra antecipada de Battlefield™ 6 e REDSEC",
+      "czech": "4. sezóna Battlefield Pro – Battlefield™ 6 a REDSEC bonus za předkoupení",
+      "danish": "Season 4 Battlefield Pro - Battlefield™ 6 og REDSEC – Forudkøbsbonus",
+      "dutch": "Season 4 Battlefield Pro - Battlefield™ 6 en REDSEC Pre-purchase Bonus",
+      "english": "Season 4 Battlefield Pro - Battlefield™ 6 and REDSEC Pre-Purchase Bonus",
+      "finnish": "Season 4 Battlefield Pro – Battlefield™ 6 ja REDSEC -ennakko-ostobonus",
+      "french": "Battlefield Pro Saison 4 - Précommande Battlefield™ 6 et REDSEC - Bonus",
+      "german": "Season 4 – Battlefield Pro – Battlefield™ 6 und REDSEC Vorabkauf-Bonus",
+      "italian": "Battlefield Pro Stagione 4 - Battlefield™ 6 e REDSEC Bonus Acquisto anticipato",
+      "japanese": "シーズン4 Battlefieldプロ - Battlefield™ 6とREDSEC 先行購入ボーナス",
+      "koreana": "Season 4 Battlefield Pro - Battlefield™ 6 및 REDSEC 예약 구매 보너스",
+      "latam": "Bono de reserva de Battlefield Pro de la Temporada 4 - Battlefield™ 6 y REDSEC",
+      "norwegian": "Sesong fire Battlefield Pro – Battlefield™ 6 og REDSEC-forhåndskjøpsbonus",
+      "polish": "Sezon 4. Battlefield Pro – Battlefield™ 6 i REDSEC: bonus za zakup w przedsprzedaży.",
+      "portuguese": "Battlefield Pro da Temporada 4 – Bónus de Compra Antecipada do Battlefield™ 6 e REDSEC",
+      "russian": "Бонус за предзаказ сезона 4 Battlefield Pro — Battlefield™ 6 и REDSEC",
+      "schinese": "第 4 赛季《战地风云》Pro - 《战地风云™ 6》和禁区冲突预购奖励",
+      "spanish": "Battlefield Pro de la temporada 4 - Bonificación de reserva de Battlefield™ 6 y REDSEC.",
+      "swedish": "Förköp av Season 4 Battlefield Pro – Battlefield™ 6 och REDSEC – Bonus",
+      "tchinese": "賽季 4《戰地風雲》Pro - 《戰地風雲™ 6》與《禁區衝突》預購獎勵",
+      "thai": "Battlefield Pro Season 4 - โบนัสการซื้อล่วงหน้า Battlefield™ 6 และ REDSEC",
+      "turkish": "4. Sezon Battlefield Pro - Battlefield™ 6 ve REDSEC Ön Satın Alım Bonusu",
+      "ukrainian": "Battlefield Pro сезону 4 — бонус за попереднє придбання Battlefield™ 6 і REDSEC"
+    },
+    "osarch": "",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "2807960",
+    "releasestate": "released",
+    "store_tags": {},
+    "type": "DLC"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "2807960",
+    "mustownapptopurchase": "2807960"
+  }
+}

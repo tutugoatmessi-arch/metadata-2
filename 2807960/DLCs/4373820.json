@@ -1,0 +1,187 @@
+{
+  "_change_number": 39724297,
+  "_missing_token": false,
+  "_sha": "e31960518c9b07c1a7b01fc2bf65ccf919c8984e",
+  "_size": 5136,
+  "appid": "4373820",
+  "common": {
+    "app_retired_publisher_request": "1",
+    "associations": {
+      "0": {
+        "name": "Battlefield Studios",
+        "type": "developer"
+      },
+      "1": {
+        "name": " Electronic Arts",
+        "type": "publisher"
+      }
+    },
+    "category": {
+      "category_1": "1",
+      "category_2": "1",
+      "category_22": "1",
+      "category_23": "1",
+      "category_27": "1",
+      "category_28": "1",
+      "category_35": "1",
+      "category_36": "1",
+      "category_45": "1",
+      "category_46": "1",
+      "category_49": "1",
+      "category_55": "1",
+      "category_57": "1",
+      "category_58": "1",
+      "category_61": "1",
+      "category_65": "1",
+      "category_66": "1",
+      "category_67": "1",
+      "category_68": "1",
+      "category_69": "1",
+      "category_70": "1",
+      "category_72": "1",
+      "category_73": "1",
+      "category_74": "1",
+      "category_75": "1",
+      "category_78": "1"
+    },
+    "controller_support": "full",
+    "exfgls": "9",
+    "gameid": "4373820",
+    "genres": {
+      "0": "1"
+    },
+    "header_image": {
+      "english": "0cd6c06ef0cf39f9883c29550b192d3ced2d7c5b/header.jpg"
+    },
+    "library_assets": {
+      "library_capsule": "en"
+    },
+    "library_assets_full": {
+      "library_capsule": {
+        "image": {
+          "english": "a30566f3515d84de69b58776c399629ff2ab7ce9/library_capsule.jpg"
+        },
+        "image2x": {
+          "english": "a30566f3515d84de69b58776c399629ff2ab7ce9/library_capsule_2x.jpg"
+        }
+      }
+    },
+    "name": "Season 3 Battlefield Pro - Battlefield™ 6 and REDSEC",
+    "name_localized": {
+      "brazilian": "Battlefield Pro Temporada 3 - Battlefield™ 6 e REDSEC",
+      "czech": "3. sezóna Battlefield Pro - Battlefield™ 6 a REDSEC",
+      "danish": "Season 3 Battlefield Pro - Battlefield™ 6 og REDSEC",
+      "dutch": "Season 3 Battlefield Pro - Battlefield™ 6 en REDSEC",
+      "english": "Season 3 Battlefield Pro - Battlefield™ 6 and REDSEC",
+      "finnish": "Season 3 Battlefield Pro - Battlefield™ 6 ja REDSEC",
+      "french": "Battlefield Pro saison 3 - Battlefield™ 6 et REDSEC",
+      "german": "Season 3 – Battlefield Pro - Battlefield™ 6 und REDSEC",
+      "italian": "Battlefield Pro Stagione 3 - Battlefield™ 6 e REDSEC",
+      "japanese": "シーズン3 Battlefieldプロ - Battlefield™ 6とREDSEC",
+      "koreana": "시즌 3 Battlefield Pro - Battlefield™ 6 및 REDSEC",
+      "latam": "Temporada 3 Battlefield Pro - Battlefield™ 6 y REDSEC",
+      "norwegian": "Sesong 3 Battlefield Pro - Battlefield™ 6 og REDSEC",
+      "polish": "Sezon 3. Battlefield Pro - Battlefield™ 6 i REDSEC",
+      "portuguese": "Temporada 3 Battlefield Pro - Battlefield™ 6 e REDSEC",
+      "russian": "Сезон 3 Battlefield Pro - Battlefield™ 6 и REDSEC",
+      "schinese": "第 3 赛季战地 Pro——《战地风云™ 6》和禁区冲突",
+      "spanish": "Temporada 3 Battlefield Pro - Battlefield™ 6 y REDSEC",
+      "swedish": "Season 3 Battlefield Pro - Battlefield™ 6 och REDSEC",
+      "tchinese": "賽季 3 戰地風雲 Pro - 戰地風雲™ 6 與禁區衝突",
+      "thai": "Season 3 Battlefield Pro - Battlefield™ 6 และ REDSEC",
+      "turkish": "3. Sezon Battlefield Pro - Battlefield™ 6 ve REDSEC",
+      "ukrainian": "Battlefield Pro сезону 3— Battlefield™ 6 і REDSEC"
+    },
+    "osarch": "",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "2807960",
+    "primary_genre": "1",
+    "releasestate": "released",
+    "review_percentage": "66",
+    "review_score": "5",
+    "small_capsule": {
+      "english": "c6733d482a640f4754a73ff4f6d914f5e872dc3a/capsule_231x87.jpg"
+    },
+    "steam_release_date": "1778576501",
+    "store_asset_mtime": "1778600439",
+    "store_screenshot": "4a47801c08dc01d6df737670222cf532b09b5fab/ss_4a47801c08dc01d6df737670222cf532b09b5fab.jpg",
+    "store_tags": {
+      "0": "19"
+    },
+    "supported_languages": {
+      "arabic": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "brazilian": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "english": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "french": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "german": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "italian": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "japanese": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "koreana": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "latam": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "polish": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "schinese": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "spanish": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "tchinese": {
+        "subtitles": "true",
+        "supported": "true"
+      }
+    },
+    "type": "DLC"
+  },
+  "extended": {
+    "developer": "Battlefield Studios",
+    "dlcavailableonstore": "1",
+    "dlcforappid": "2807960",
+    "homepage": "https://www.ea.com/games/battlefield/battlefield-6",
+    "mustownapptopurchase": "2807960",
+    "publisher": " Electronic Arts"
+  }
+}

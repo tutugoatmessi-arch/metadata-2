@@ -1,0 +1,50 @@
+{
+  "_change_number": 39782460,
+  "_missing_token": false,
+  "_sha": "2cbb97ff38c3d139fa7a4ca772d9c64ede43b765",
+  "_size": 2016,
+  "appid": "5421190",
+  "common": {
+    "exfgls": "9",
+    "gameid": "5421190",
+    "name": "Battlefield™ 6 Game of the Year Edition Marker",
+    "name_localized": {
+      "brazilian": "Marcador do Battlefield™ 6 Edição Game of the Year",
+      "czech": "Battlefield™ 6 Game of the Year Edition Marker",
+      "danish": "Battlefield™ 6 Game of the Year Edition-markør",
+      "dutch": "Battlefield™ 6 Game of the Year Edition Marker",
+      "english": "Battlefield™ 6 Game of the Year Edition Marker",
+      "finnish": "Battlefield™ 6 Game of the Year Edition Marker",
+      "french": "Marqueur Battlefield™ 6 Édition Jeu de l'année",
+      "german": "Battlefield™ 6 Game of the Year Edition-Marker",
+      "italian": "Marker Battlefield™ 6 Game of the Year Edition",
+      "japanese": "「Battlefield™ 6 Game of the Year Edition」マーカー",
+      "koreana": "Battlefield™ 6 Game of the Year Edition 마커",
+      "latam": "Marcador de Battlefield™ 6 Game of the Year Edition",
+      "norwegian": "Battlefield™ 6 Game of the Year Edition Marker",
+      "polish": "Znacznik Edycji Gry Roku Battlefield™ 6",
+      "portuguese": "Marcador Battlefield™ 6 Game of the Year Edition",
+      "russian": "Battlefield™ 6 издание Game of the Year Marker",
+      "schinese": "《战地风云™ 6》年度最佳游戏版标识",
+      "spanish": "Marcador de Battlefield™ 6 Game of the Year Edition",
+      "swedish": "Battlefield™ 6 Game of the Year Edition-markör",
+      "tchinese": "《戰地風雲™ 6》年度最佳遊戲版標記",
+      "thai": "มาร์คเกอร์ Battlefield™ 6 Game of the Year Edition",
+      "turkish": "Battlefield™ 6 Game of the Year İşareti",
+      "ukrainian": "Battlefield™ 6: маркер для видання Game of the Year"
+    },
+    "osarch": "",
+    "oscpu": "",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "2807960",
+    "releasestate": "released",
+    "store_tags": {},
+    "type": "DLC"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "2807960",
+    "mustownapptopurchase": "2807960"
+  }
+}
