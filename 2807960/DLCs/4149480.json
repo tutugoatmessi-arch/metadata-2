@@ -1,0 +1,204 @@
+{
+  "_change_number": 35789325,
+  "_missing_token": false,
+  "_sha": "697b145ca0f8c0475e9b9cc9c0245992ac2ad83d",
+  "_size": 5287,
+  "appid": "4149480",
+  "common": {
+    "app_retired_publisher_request": "1",
+    "associations": {
+      "0": {
+        "name": "Battlefield Studios",
+        "type": "developer"
+      },
+      "1": {
+        "name": "Electronic Arts",
+        "type": "publisher"
+      }
+    },
+    "category": {
+      "category_1": "1",
+      "category_2": "1",
+      "category_22": "1",
+      "category_23": "1",
+      "category_27": "1",
+      "category_28": "1",
+      "category_35": "1",
+      "category_36": "1",
+      "category_45": "1",
+      "category_46": "1",
+      "category_49": "1",
+      "category_55": "1",
+      "category_57": "1",
+      "category_58": "1",
+      "category_61": "1",
+      "category_65": "1",
+      "category_66": "1",
+      "category_67": "1",
+      "category_68": "1",
+      "category_69": "1",
+      "category_70": "1",
+      "category_72": "1",
+      "category_73": "1",
+      "category_74": "1",
+      "category_75": "1",
+      "category_78": "1"
+    },
+    "controller_support": "full",
+    "exfgls": "9",
+    "gameid": "4149480",
+    "genres": {
+      "0": "1"
+    },
+    "header_image": {
+      "english": "9c87445a9485964c47a6d7c3af4efbc885760dce/header.jpg"
+    },
+    "library_assets": {
+      "library_capsule": "en"
+    },
+    "library_assets_full": {
+      "library_capsule": {
+        "image": {
+          "english": "d9d605f1c0789b251a9d6787e70a76753708bbe3/library_capsule.jpg"
+        },
+        "image2x": {
+          "english": "d9d605f1c0789b251a9d6787e70a76753708bbe3/library_capsule_2x.jpg"
+        }
+      }
+    },
+    "name": "Toxic Tide Pack - Battlefield™ 6 and REDSEC",
+    "name_localized": {
+      "brazilian": "Pacote Maré Tóxica - Battlefield™ 6 e REDSEC",
+      "czech": "Balíček Toxic Tide – Battlefield™ 6 a REDSEC",
+      "danish": "Toxic Tide Pack – Battlefield™ 6 og REDSEC",
+      "dutch": "Toxic Tide-pakket - Battlefield™ 6 en REDSEC",
+      "english": "Toxic Tide Pack - Battlefield™ 6 and REDSEC",
+      "finnish": "Toxic Tide Pack – Battlefield™ 6 ja REDSEC",
+      "french": "Pack Marée Toxique – Battlefield™ 6 et REDSEC",
+      "german": "Toxische-Flut-Pack – Battlefield™ 6 und REDSEC",
+      "italian": "Pacchetto Marea tossica - Battlefield™ 6 e REDSEC",
+      "japanese": "「トキシック・タイドパック」 - 「Battlefield™ 6」およびREDSEC",
+      "koreana": "톡식 타이드 팩 - Battlefield™ 6 및 REDSEC",
+      "latam": "Pack Marea tóxica - Battlefield™ 6 y REDSEC",
+      "norwegian": "Toxic Tide-pakken – Battlefield™ 6 og REDSEC",
+      "polish": "Pakiet „Toksyczna fala” - Battlefield™ 6 i REDSEC",
+      "portuguese": "Pacote Toxic Tide - Battlefield™ 6 e REDSEC",
+      "russian": "Набор Toxic Tide - Battlefield™ 6 и REDSEC",
+      "schinese": "剧毒浪潮组合包 - 《战地风云™ 6》和禁区冲突",
+      "spanish": "Pack Marea tóxica - Battlefield™ 6 y REDSEC",
+      "swedish": "Toxic Tide Pack - Battlefield™ 6 och REDSEC",
+      "tchinese": "劇毒浪潮組合包 -《戰地風雲™ 6》和《禁區衝突》",
+      "thai": "Toxic Tide Pack - Battlefield™ 6 และ REDSEC",
+      "turkish": "Toxic Tide Pack - Battlefield™ 6 ve REDSEC",
+      "ukrainian": "Набір «Токсична хвиля» — Battlefield™ 6 і REDSEC"
+    },
+    "osarch": "",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "2807960",
+    "primary_genre": "1",
+    "releasestate": "released",
+    "small_capsule": {
+      "english": "b498b5f04827a79cf7bd48873366b5709f7299d4/capsule_231x87.jpg"
+    },
+    "steam_release_date": "1771318860",
+    "store_asset_mtime": "1771350906",
+    "store_screenshot": "d333322ecbd7066fa35a9f902fd5ed7e92d19eac/ss_d333322ecbd7066fa35a9f902fd5ed7e92d19eac.jpg",
+    "store_tags": {
+      "0": "3859",
+      "1": "1663",
+      "10": "4175",
+      "11": "1708",
+      "12": "176981",
+      "13": "5363",
+      "14": "1775",
+      "15": "7926",
+      "16": "4667",
+      "17": "4166",
+      "18": "1685",
+      "19": "3810",
+      "2": "19",
+      "3": "4168",
+      "4": "4182",
+      "5": "1774",
+      "6": "1678",
+      "7": "5673",
+      "8": "3993",
+      "9": "3965"
+    },
+    "supported_languages": {
+      "arabic": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "brazilian": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "english": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "french": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "german": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "italian": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "japanese": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "koreana": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "latam": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "polish": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "schinese": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "spanish": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "tchinese": {
+        "subtitles": "true",
+        "supported": "true"
+      }
+    },
+    "type": "DLC"
+  },
+  "extended": {
+    "developer": "Battlefield Studios",
+    "dlcavailableonstore": "1",
+    "dlcforappid": "2807960",
+    "homepage": "https://www.ea.com/games/battlefield/battlefield-6",
+    "mustownapptopurchase": "2807960",
+    "publisher": "Electronic Arts"
+  }
+}

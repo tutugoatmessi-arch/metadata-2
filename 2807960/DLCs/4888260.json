@@ -1,0 +1,204 @@
+{
+  "_change_number": 39774938,
+  "_missing_token": false,
+  "_sha": "649f113e1e972ac0d2607e9bbff6a0c51edc779a",
+  "_size": 5419,
+  "appid": "4888260",
+  "common": {
+    "associations": {
+      "0": {
+        "name": "Battlefield Studios",
+        "type": "developer"
+      },
+      "1": {
+        "name": "Electronic Arts",
+        "type": "publisher"
+      }
+    },
+    "category": {
+      "category_1": "1",
+      "category_2": "1",
+      "category_22": "1",
+      "category_23": "1",
+      "category_27": "1",
+      "category_28": "1",
+      "category_35": "1",
+      "category_36": "1",
+      "category_45": "1",
+      "category_46": "1",
+      "category_49": "1",
+      "category_55": "1",
+      "category_57": "1",
+      "category_58": "1",
+      "category_61": "1",
+      "category_65": "1",
+      "category_66": "1",
+      "category_67": "1",
+      "category_68": "1",
+      "category_69": "1",
+      "category_70": "1",
+      "category_72": "1",
+      "category_73": "1",
+      "category_74": "1",
+      "category_75": "1",
+      "category_78": "1"
+    },
+    "controller_support": "full",
+    "exfgls": "9",
+    "gameid": "4888260",
+    "genres": {
+      "0": "1"
+    },
+    "header_image": {
+      "english": "5c59f9f1aff5c097851b533caebf30de3edfd0af/header.jpg"
+    },
+    "library_assets": {
+      "library_capsule": "en"
+    },
+    "library_assets_full": {
+      "library_capsule": {
+        "image": {
+          "english": "315490ee3dd69b3284fa717af257cdd2c7529d7e/library_capsule.jpg"
+        },
+        "image2x": {
+          "english": "315490ee3dd69b3284fa717af257cdd2c7529d7e/library_capsule_2x.jpg"
+        }
+      }
+    },
+    "name": "Season 5 Advanced Pack - Battlefield™ 6 and REDSEC",
+    "name_localized": {
+      "brazilian": "Pacote Avançado da Temporada 5 - Battlefield™ 6 e REDSEC",
+      "czech": "Pokročilý balíček pro 5. sezónu –⁠ Battlefield™ 6 a REDSEC",
+      "danish": "Season 5 Advanced Pack - Battlefield™ 6 og REDSEC",
+      "dutch": "Season 5 Advanced Pack - Battlefield™ 6 en REDSEC",
+      "english": "Season 5 Advanced Pack - Battlefield™ 6 and REDSEC",
+      "finnish": "Season 5 Advanced Pack - Battlefield™ 6 ja REDSEC",
+      "french": "Pack avancé saison 5 - Battlefield™ 6 et REDSEC",
+      "german": "Season 5 – Erweitertes Pack - Battlefield™ 6 und REDSEC",
+      "italian": "Pacchetto avanzato Stagione 5 - Battlefield™ 6 e REDSEC",
+      "japanese": "シーズン5アドバンスドパック - Battlefield™ 6とREDSEC",
+      "koreana": "Season 5 어드밴스드 팩 - Battlefield™ 6 및 REDSEC",
+      "latam": "Temporada 5, pack avanzado - Battlefield™ 6 y REDSEC",
+      "norwegian": "Sesong 5 Advanced Pack – Battlefield™ 6 og REDSEC",
+      "polish": "Pakiet zaawansowany sezonu 5. - Battlefield™ 6 i REDSEC",
+      "portuguese": "Season 5 Advanced Pack - Battlefield™ 6 e REDSEC",
+      "russian": "Набор Advanced сезона 5 — Battlefield™ 6 и REDSEC",
+      "schinese": "第 5 赛季进阶组合包——《战地风云™ 6》和禁区冲突",
+      "spanish": "Pack avanzado de la temporada 5 - Battlefield™ 6 y REDSEC",
+      "swedish": "Season 5 Advanced Pack - Battlefield™ 6 och REDSEC",
+      "tchinese": "《戰地風雲™ 6》與《禁區衝突》：賽季 5 進階組合包",
+      "thai": "Season 5 Advanced Pack - Battlefield™ 6 และ REDSEC",
+      "turkish": "5. Sezon Gelişmiş Paket - Battlefield™ 6 ve REDSEC",
+      "ukrainian": "Розширений набір сезону 5 — Battlefield™ 6 і REDSEC"
+    },
+    "osarch": "",
+    "oscpu": "",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "2807960",
+    "primary_genre": "1",
+    "releasestate": "released",
+    "small_capsule": {
+      "english": "5c2f44f7e38d518c3485f93bbcd56248e9971842/capsule_231x87.jpg"
+    },
+    "steam_release_date": "1791881945",
+    "store_asset_mtime": "1790102514",
+    "store_screenshot": "9c828ede02602b75151188fa7f299126f4460422/ss_9c828ede02602b75151188fa7f299126f4460422.jpg",
+    "store_tags": {
+      "0": "3859",
+      "1": "1663",
+      "10": "4175",
+      "11": "1708",
+      "12": "3965",
+      "13": "5363",
+      "14": "1775",
+      "15": "4667",
+      "16": "1685",
+      "17": "7926",
+      "18": "4166",
+      "19": "3810",
+      "2": "19",
+      "3": "4168",
+      "4": "1774",
+      "5": "4182",
+      "6": "1678",
+      "7": "5673",
+      "8": "3993",
+      "9": "176981"
+    },
+    "supported_languages": {
+      "arabic": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "brazilian": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "english": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "french": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "german": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "italian": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "japanese": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "koreana": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "latam": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "polish": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "schinese": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "spanish": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "tchinese": {
+        "subtitles": "true",
+        "supported": "true"
+      }
+    },
+    "type": "DLC"
+  },
+  "extended": {
+    "developer": "Battlefield Studios",
+    "dlcavailableonstore": "1",
+    "dlcforappid": "2807960",
+    "homepage": "https://www.ea.com/games/battlefield/battlefield-6",
+    "mustownapptopurchase": "2807960",
+    "publisher": "Electronic Arts"
+  }
+}

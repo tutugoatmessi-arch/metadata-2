@@ -1,0 +1,48 @@
+{
+  "_change_number": 39211983,
+  "_missing_token": false,
+  "_sha": "400e3d97830b9fdb7b2d53c0bcb9348047a019e6",
+  "_size": 1915,
+  "appid": "3348490",
+  "common": {
+    "exfgls": "9",
+    "gameid": "3348490",
+    "name": "Battlefield™ 6 - Single Player HD Textures",
+    "name_localized": {
+      "brazilian": "Battlefield™ 6 - Texturas em HD para o modo solo",
+      "czech": "Battlefield™ 6 –⁠ HD textury sólové hry",
+      "danish": "Battlefield™ 6 – Singleplayer HD-teksturer",
+      "dutch": "Battlefield™ 6 - Singleplayer HD Textures",
+      "english": "Battlefield™ 6 - Single Player HD Textures",
+      "finnish": "Battlefield™ 6 – Yksinpelin HD-tekstuurit",
+      "french": "Battlefield™ 6 -  Textures HD du mode solo",
+      "german": "Battlefield™ 6 – Singleplayer-HD-Texturen",
+      "italian": "Battlefield™ 6 - Texture HD della campagna",
+      "japanese": "Battlefield™ 6 - シングルプレイヤーHDテクスチャ",
+      "koreana": "Battlefield™ 6 - 싱글 플레이어 HD 텍스처",
+      "latam": "Battlefield™ 6 - Texturas HD Campaña",
+      "norwegian": "Battlefield™ 6 – enspiller-HD-teksturer",
+      "polish": "Battlefield™ 6 – tekstury HD dla trybu jednoosobowego",
+      "portuguese": "Battlefield™ 6 - Texturas HD Um Jogador",
+      "russian": "Battlefield™ 6 — Одиночная игра: HD-текстуры",
+      "schinese": "《战地风云™ 6》- 单人模式高清纹理",
+      "spanish": "Battlefield™ 6 - Texturas HD modo campaña",
+      "swedish": "Battlefield™ 6 – HD-texturer för enspelare",
+      "tchinese": "《戰地風雲™ 6》：單人遊戲 HD 材質",
+      "thai": "Battlefield™ 6 - Single Player HD Textures",
+      "turkish": "Battlefield™ 6 - Tek Oyunculu HD Kaplamalar",
+      "ukrainian": "Battlefield™ 6 — HD-текстури для одиночної гри"
+    },
+    "osarch": "",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "2807960",
+    "releasestate": "released",
+    "type": "DLC"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "2807960",
+    "mustownapptopurchase": "2807960"
+  }
+}

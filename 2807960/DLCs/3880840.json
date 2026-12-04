@@ -1,0 +1,196 @@
+{
+  "_change_number": 37043223,
+  "_missing_token": false,
+  "_sha": "e052773b4551d38f1673f5f1e61b1de06a5cc24d",
+  "_size": 5190,
+  "appid": "3880840",
+  "common": {
+    "app_retired_publisher_request": "1",
+    "associations": {
+      "0": {
+        "name": "Battlefield Studios",
+        "type": "developer"
+      },
+      "1": {
+        "name": "Electronic Arts",
+        "type": "publisher"
+      }
+    },
+    "category": {
+      "category_1": "1",
+      "category_2": "1",
+      "category_22": "1",
+      "category_23": "1",
+      "category_27": "1",
+      "category_28": "1",
+      "category_35": "1",
+      "category_36": "1",
+      "category_49": "1",
+      "category_55": "1",
+      "category_57": "1",
+      "category_58": "1",
+      "category_61": "1"
+    },
+    "controller_support": "full",
+    "controllertagwizard": "1",
+    "exfgls": "9",
+    "gameid": "3880840",
+    "genres": {
+      "0": "1"
+    },
+    "header_image": {
+      "english": "18e44997d1fd984c8e7eda5bf7b53f4066e969b2/header.jpg"
+    },
+    "library_assets": {
+      "library_capsule": "en"
+    },
+    "library_assets_full": {
+      "library_capsule": {
+        "image": {
+          "english": "b81430ab2f27495076883e8f78685f8160d733e6/library_capsule.jpg"
+        },
+        "image2x": {
+          "english": "b81430ab2f27495076883e8f78685f8160d733e6/library_capsule_2x.jpg"
+        }
+      }
+    },
+    "name": "BF Pro Battlepass (Season 1)",
+    "name_localized": {
+      "brazilian": "Battlefield Pro Temporada 1 - Battlefield™ 6 e REDSEC",
+      "czech": "1. sezóna Battlefield Pro - Battlefield™ 6 a REDSEC",
+      "danish": "Season 1 Battlefield Pro - Battlefield™ 6 og REDSEC",
+      "dutch": "Season 1 Battlefield Pro - Battlefield™ 6 en REDSEC",
+      "english": "Season 1 Battlefield Pro - Battlefield™ 6 and REDSEC",
+      "finnish": "Season 1 Battlefield Pro – Battlefield™ 6 ja REDSEC",
+      "french": "Battlefield Pro saison 1 - Battlefield™ 6 et REDSEC",
+      "german": "Season 1 – Battlefield Pro - Battlefield™ 6 und REDSEC",
+      "italian": "Battlefield Pro Stagione 1 - Battlefield™ 6 e REDSEC",
+      "japanese": "シーズン1 Battlefieldプロ - Battlefield™ 6とREDSEC",
+      "koreana": "시즌 1 Battlefield Pro - Battlefield™ 6 및 REDSEC",
+      "latam": "Temporada 1 Battlefield Pro - Battlefield™ 6 y REDSEC",
+      "norwegian": "Sesong 1 Battlefield Pro - Battlefield™ 6 og REDSEC",
+      "polish": "Sezon 1. Battlefield Pro - Battlefield™ 6 i REDSEC",
+      "portuguese": "Temporada 1 Battlefield Pro - Battlefield™ 6 e REDSEC",
+      "russian": "Сезон 1 Battlefield Pro - Battlefield™ 6 и REDSEC",
+      "schinese": "第 1 赛季战地 Pro——《战地风云™ 6》和禁区冲突",
+      "spanish": "Temporada 1 Battlefield Pro - Battlefield™ 6 y REDSEC",
+      "swedish": "Season 1 Battlefield Pro - Battlefield™ 6 och REDSEC",
+      "tchinese": "賽季 1 戰地風雲 Pro - 戰地風雲™ 6 與禁區衝突",
+      "thai": "Season 1 Battlefield Pro - Battlefield™ 6 และ REDSEC",
+      "turkish": "1. Sezon Battlefield Pro - Battlefield™ 6 ve REDSEC",
+      "ukrainian": "Battlefield Pro сезону 1 — Battlefield™ 6 і REDSEC"
+    },
+    "osarch": "",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "2807960",
+    "primary_genre": "1",
+    "releasestate": "released",
+    "review_percentage": "16",
+    "review_score": "1",
+    "small_capsule": {
+      "english": "192ce3ca3455f313fd3749ed849b2d1bca8a5e78/capsule_231x87.jpg"
+    },
+    "steam_release_date": "1761663540",
+    "store_asset_mtime": "1762194527",
+    "store_screenshot": "363555e49ee7d94cf63c952f6aa6a2f86d3a24db/ss_363555e49ee7d94cf63c952f6aa6a2f86d3a24db.jpg",
+    "store_tags": {
+      "0": "19",
+      "1": "1663",
+      "10": "3993",
+      "11": "1708",
+      "12": "5363",
+      "13": "176981",
+      "14": "4166",
+      "15": "4667",
+      "16": "1775",
+      "17": "1685",
+      "18": "3810",
+      "2": "3859",
+      "3": "1678",
+      "4": "4168",
+      "5": "4182",
+      "6": "1774",
+      "7": "5673",
+      "8": "3965",
+      "9": "4175"
+    },
+    "supported_languages": {
+      "arabic": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "brazilian": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "english": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "french": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "german": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "italian": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "japanese": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "koreana": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "latam": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "polish": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "schinese": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "spanish": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "tchinese": {
+        "subtitles": "true",
+        "supported": "true"
+      }
+    },
+    "type": "DLC"
+  },
+  "extended": {
+    "additionalcontentforapps": {
+      "3028330": "1"
+    },
+    "developer": "Battlefield Studios",
+    "dlcavailableonstore": "1",
+    "dlcforappid": "2807960",
+    "homepage": "https://www.ea.com/games/battlefield/battlefield-6",
+    "mustownapptopurchase": "2807960",
+    "publisher": "Electronic Arts"
+  }
+}

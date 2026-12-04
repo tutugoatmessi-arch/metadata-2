@@ -1,0 +1,48 @@
+{
+  "_change_number": 39211983,
+  "_missing_token": false,
+  "_sha": "d464e700596dfc1cb3b9d43de974532fb9619679",
+  "_size": 1585,
+  "appid": "3348440",
+  "common": {
+    "exfgls": "9",
+    "gameid": "3348440",
+    "name": "Battlefield™ 6 Multiplayer",
+    "name_localized": {
+      "brazilian": "Battlefield™ 6 Multiplayer",
+      "czech": "Battlefield™ 6⁠⁠⁠⁠⁠⁠ hra pro více hráčů",
+      "danish": "Battlefield™ 6 multiplayer",
+      "dutch": "Battlefield™ 6 Multiplayer",
+      "english": "Battlefield™ 6 Multiplayer",
+      "finnish": "Battlefield™ 6 Moninpeli",
+      "french": "Battlefield™ 6 Multijoueur",
+      "german": "Battlefield™ 6 Multiplayer",
+      "italian": "Multigiocatore di Battlefield™ 6",
+      "japanese": "Battlefield™ 6 マルチプレイヤー",
+      "koreana": "Battlefield™ 6 멀티플레이어",
+      "latam": "Battlefield™ 6 Multijugador",
+      "norwegian": "Battlefield™ 6 flerspiller",
+      "polish": "Battlefield™ 6 gra wieloosobowa",
+      "portuguese": "Battlefield™ 6 Multijogador",
+      "russian": "Battlefield™ 6 — Сетевая игра",
+      "schinese": "《战地风云™ 6》多人模式",
+      "spanish": "Battlefield™ 6 Multijugador",
+      "swedish": "Battlefield™ 6 flera spelare",
+      "tchinese": "《戰地風雲™ 6》多人模式",
+      "thai": "Battlefield™ 6 โหมดหลายผู้เล่น",
+      "turkish": "Battlefield™ 6 Çok Oyunculu",
+      "ukrainian": "Battlefield™ 6 багатокористувацька гра"
+    },
+    "osarch": "",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "2807960",
+    "releasestate": "released",
+    "type": "DLC"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "2807960",
+    "mustownapptopurchase": "2807960"
+  }
+}

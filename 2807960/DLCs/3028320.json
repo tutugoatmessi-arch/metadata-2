@@ -1,0 +1,48 @@
+{
+  "_change_number": 39211983,
+  "_missing_token": false,
+  "_sha": "6ab8b41731d43cedfe6cac6073b0c5a094103444",
+  "_size": 1363,
+  "appid": "3028320",
+  "common": {
+    "exfgls": "9",
+    "gameid": "3028320",
+    "name": "Battlefield™ 6 Marker",
+    "name_localized": {
+      "brazilian": "Marcador do Battlefield™ 6",
+      "czech": "Battlefield™ 6 Marker",
+      "danish": "Battlefield™ 6 – Markør",
+      "dutch": "Battlefield™ 6 Marker",
+      "english": "Battlefield™ 6 Marker",
+      "finnish": "Battlefield™ 6 Marker",
+      "french": "Marqueur Battlefield™ 6",
+      "german": "Battlefield™ 6-Marker",
+      "italian": "Marker Battlefield™ 6",
+      "japanese": "Battlefield™ 6 マーカー",
+      "koreana": "Battlefield™ 6 마커",
+      "latam": "Marcador de Battlefield™ 6",
+      "norwegian": "Battlefield™ 6 Marker",
+      "polish": "Znacznik Battlefield™ 6",
+      "portuguese": "Marcador Battlefield™ 6",
+      "russian": "Отметка Battlefield™ 6",
+      "schinese": "《战地风云™ 6》标记",
+      "spanish": "Marcador de Battlefield™ 6",
+      "swedish": "Battlefield™ 6 Marker",
+      "tchinese": "《戰地風雲™ 6》標記",
+      "thai": "Battlefield™ 6 Marker",
+      "turkish": "Battlefield™ 6 İşareti",
+      "ukrainian": "Маркер Battlefield™ 6"
+    },
+    "osarch": "",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "2807960",
+    "releasestate": "released",
+    "type": "DLC"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "2807960",
+    "mustownapptopurchase": "2807960"
+  }
+}

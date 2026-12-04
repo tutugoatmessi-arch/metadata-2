@@ -1,0 +1,48 @@
+{
+  "_change_number": 39211983,
+  "_missing_token": false,
+  "_sha": "229d6e36126131e9f63c08c3ed0b1d5ad280e6ae",
+  "_size": 1893,
+  "appid": "3348450",
+  "common": {
+    "exfgls": "9",
+    "gameid": "3348450",
+    "name": "Battlefield™ 6 Multiplayer HD Textures",
+    "name_localized": {
+      "brazilian": "Battlefield™ 6 Texturas HD Multiplayer",
+      "czech": "Battlefield™ 6 HD textury hry pro více hráčů",
+      "danish": "Battlefield™ 6 Multiplayer HD-teksturer",
+      "dutch": "Battlefield™ 6 Multiplayer HD Textures",
+      "english": "Battlefield™ 6 Multiplayer HD Textures",
+      "finnish": "Battlefield™ 6 – Moninpelin HD-tekstuurit",
+      "french": "Textures HD du mode multijoueur de Battlefield™ 6",
+      "german": "Battlefield™ 6 Multiplayer-HD-Texturen",
+      "italian": "Texture HD del Multigiocatore di Battlefield™ 6",
+      "japanese": "Battlefield™ 6 マルチプレイヤーHDテクスチャ",
+      "koreana": "Battlefield™ 6 멀티플레이어 HD 텍스처",
+      "latam": "Texturas HD de Battlefield™ 6 Multijugador",
+      "norwegian": "Battlefield™ 6 flerspiller-HD-teksturer",
+      "polish": "Battlefield™ 6 tekstury HD dla trybu wieloosobowego",
+      "portuguese": "Battlefield™ 6 Multijogador Texturas HD",
+      "russian": "Battlefield™ 6 — Сетевая игра: HD-текстуры",
+      "schinese": "《战地风云™ 6》多人模式高清纹理",
+      "spanish": "Battlefield™ 6 Texturas HD multijugador",
+      "swedish": "Battlefield™ 6 – HD-texturer för flerspelare",
+      "tchinese": "《戰地風雲™ 6》多人模式 HD 材質",
+      "thai": "Battlefield™ 6 Multiplayer HD Textures",
+      "turkish": "Battlefield™ 6 Çok Oyunculu HD Kaplamalar",
+      "ukrainian": "HD-текстури для багатокористувацької гри Battlefield™ 6"
+    },
+    "osarch": "",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "2807960",
+    "releasestate": "released",
+    "type": "DLC"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "2807960",
+    "mustownapptopurchase": "2807960"
+  }
+}

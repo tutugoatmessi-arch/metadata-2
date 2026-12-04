@@ -1,0 +1,48 @@
+{
+  "_change_number": 39211983,
+  "_missing_token": false,
+  "_sha": "311ad2d91c6ecc84a199084d5ad543c9fda63d87",
+  "_size": 1615,
+  "appid": "3348430",
+  "common": {
+    "exfgls": "9",
+    "gameid": "3348430",
+    "name": "Battlefield™ REDSEC HD Textures",
+    "name_localized": {
+      "brazilian": "Texturas HD do Battlefield™ REDSEC",
+      "czech": "Battlefield™ REDSEC HD Textures",
+      "danish": "Battlefield™ REDSEC HD-teksturer",
+      "dutch": "Battlefield™ REDSEC HD Textures",
+      "english": "Battlefield™ REDSEC HD Textures",
+      "finnish": "Battlefield™ REDSEC HD -tekstuurit",
+      "french": "Textures HD de Battlefield™ REDSEC",
+      "german": "Battlefield™ REDSEC HD-Texturen",
+      "italian": "Battlefield™ REDSEC Texture HD",
+      "japanese": "Battlefield™ REDSEC HDテクスチャ",
+      "koreana": "Battlefield™ REDSEC HD 텍스처",
+      "latam": "Texturas HD de Battlefield™ REDSEC",
+      "norwegian": "Battlefield™ REDSEC HD-teksturer",
+      "polish": "Battlefield™ REDSEC tekstury HD",
+      "portuguese": "Texturas HD REDSEC de Battlefield™",
+      "russian": "Battlefield™ REDSEC HD-текстуры",
+      "schinese": "《战地风云™》禁区冲突 HD 材质",
+      "spanish": "Texturas HD de Battlefield™ REDSEC",
+      "swedish": "Battlefield™ REDSEC HD-texturer",
+      "tchinese": "戰地風雲™ 禁區衝突高解析度材質",
+      "thai": "Battlefield™ REDSEC HD Textures",
+      "turkish": "Battlefield™ REDSEC HD Dokuları",
+      "ukrainian": "HD-текстури для Battlefield™ REDSEC"
+    },
+    "osarch": "",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "2807960",
+    "releasestate": "released",
+    "type": "DLC"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "2807960",
+    "mustownapptopurchase": "2807960"
+  }
+}

@@ -1,7 +1,7 @@
 {
-  "updated_at": 1796060210,
-  "total_games": 73,
-  "total_dlcs": 783,
+  "updated_at": 1796401176,
+  "total_games": 74,
+  "total_dlcs": 834,
   "games": {
     "1030840": [
       "1316300"
@@ -484,6 +484,59 @@
     ],
     "280680": [
       "315160"
+    ],
+    "2807960": [
+      "3028320",
+      "3028330",
+      "3348410",
+      "3348420",
+      "3348430",
+      "3348440",
+      "3348450",
+      "3348460",
+      "3348470",
+      "3348480",
+      "3348490",
+      "3574340",
+      "3574350",
+      "3574360",
+      "3574500",
+      "3645440",
+      "3880840",
+      "3933020",
+      "3933030",
+      "3933040",
+      "3933050",
+      "3933060",
+      "3933070",
+      "4031710",
+      "4031720",
+      "4031730",
+      "4031740",
+      "4031750",
+      "4149400",
+      "4149410",
+      "4149420",
+      "4149430",
+      "4149440",
+      "4149480",
+      "4373810",
+      "4373820",
+      "4373830",
+      "4373840",
+      "4373850",
+      "4600460",
+      "4600470",
+      "4600480",
+      "4600490",
+      "4600500",
+      "4888260",
+      "4888270",
+      "4888290",
+      "4888300",
+      "4888690",
+      "4888700",
+      "5421190"
     ],
     "2840770": [
       "2857020",
@@ -4296,6 +4349,24 @@
       "store_visible": false,
       "metadata_file": "2840770/DLCs/3005010.json"
     },
+    "3028320": {
+      "appid": "3028320",
+      "name": "Battlefield™ 6 Marker",
+      "image": "",
+      "parent": "2807960",
+      "store_visible": false,
+      "metadata_file": "2807960/DLCs/3028320.json",
+      "metadata_status": "appinfo"
+    },
+    "3028330": {
+      "appid": "3028330",
+      "name": "Battlefield™ REDSEC",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3028330/7f156ef258b0b34011363f8da61b7e2a714232c7/header.jpg",
+      "parent": "2807960",
+      "store_visible": false,
+      "metadata_file": "2807960/DLCs/3028330.json",
+      "metadata_status": "appinfo"
+    },
     "3035580": {
       "appid": "3035580",
       "name": "Assassin's Creed Mirage Ubisoft Activation",
@@ -5589,6 +5660,87 @@
       "metadata_file": "3059520/DLCs/3335260.json",
       "metadata_status": "appinfo"
     },
+    "3348410": {
+      "appid": "3348410",
+      "name": "Battlefield™ 6 HD Textures",
+      "image": "",
+      "parent": "2807960",
+      "store_visible": false,
+      "metadata_file": "2807960/DLCs/3348410.json",
+      "metadata_status": "appinfo"
+    },
+    "3348420": {
+      "appid": "3348420",
+      "name": "Battlefield™ REDSEC",
+      "image": "",
+      "parent": "2807960",
+      "store_visible": false,
+      "metadata_file": "2807960/DLCs/3348420.json",
+      "metadata_status": "appinfo"
+    },
+    "3348430": {
+      "appid": "3348430",
+      "name": "Battlefield™ REDSEC HD Textures",
+      "image": "",
+      "parent": "2807960",
+      "store_visible": false,
+      "metadata_file": "2807960/DLCs/3348430.json",
+      "metadata_status": "appinfo"
+    },
+    "3348440": {
+      "appid": "3348440",
+      "name": "Battlefield™ 6 Multiplayer",
+      "image": "",
+      "parent": "2807960",
+      "store_visible": false,
+      "metadata_file": "2807960/DLCs/3348440.json",
+      "metadata_status": "appinfo"
+    },
+    "3348450": {
+      "appid": "3348450",
+      "name": "Battlefield™ 6 Multiplayer HD Textures",
+      "image": "",
+      "parent": "2807960",
+      "store_visible": false,
+      "metadata_file": "2807960/DLCs/3348450.json",
+      "metadata_status": "appinfo"
+    },
+    "3348460": {
+      "appid": "3348460",
+      "name": "Battlefield™ 6 Multiplayer & Single Player Shared HD Textures",
+      "image": "",
+      "parent": "2807960",
+      "store_visible": false,
+      "metadata_file": "2807960/DLCs/3348460.json",
+      "metadata_status": "appinfo"
+    },
+    "3348470": {
+      "appid": "3348470",
+      "name": "Battlefield™ 6 Multiplayer & Single Player Shared Data",
+      "image": "",
+      "parent": "2807960",
+      "store_visible": false,
+      "metadata_file": "2807960/DLCs/3348470.json",
+      "metadata_status": "appinfo"
+    },
+    "3348480": {
+      "appid": "3348480",
+      "name": "Battlefield™ 6 Single Player",
+      "image": "",
+      "parent": "2807960",
+      "store_visible": false,
+      "metadata_file": "2807960/DLCs/3348480.json",
+      "metadata_status": "appinfo"
+    },
+    "3348490": {
+      "appid": "3348490",
+      "name": "Battlefield™ 6 - Single Player HD Textures",
+      "image": "",
+      "parent": "2807960",
+      "store_visible": false,
+      "metadata_file": "2807960/DLCs/3348490.json",
+      "metadata_status": "appinfo"
+    },
     "3349320": {
       "appid": "3349320",
       "name": "ARK: Extinction Ascended",
@@ -5921,6 +6073,42 @@
       "store_visible": false,
       "metadata_file": "2399830/DLCs/3571730.json"
     },
+    "3574340": {
+      "appid": "3574340",
+      "name": "Battlefield™ 6 - Phantom Content",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3574340/e2c712f18ea8c424e6dc07b53cc2267e0c8c185c/header.jpg",
+      "parent": "2807960",
+      "store_visible": false,
+      "metadata_file": "2807960/DLCs/3574340.json",
+      "metadata_status": "appinfo"
+    },
+    "3574350": {
+      "appid": "3574350",
+      "name": "Battlefield™ 6 - Phantom Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3574350/b732689063882781519347dd0543fd84644fe73f/header.jpg",
+      "parent": "2807960",
+      "store_visible": false,
+      "metadata_file": "2807960/DLCs/3574350.json",
+      "metadata_status": "appinfo"
+    },
+    "3574360": {
+      "appid": "3574360",
+      "name": "Battlefield™ 6 - Phantom Upgrade",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3574360/70e7e52935622e01395868c7f5b2979bbdbc758d/header.jpg",
+      "parent": "2807960",
+      "store_visible": false,
+      "metadata_file": "2807960/DLCs/3574360.json",
+      "metadata_status": "appinfo"
+    },
+    "3574500": {
+      "appid": "3574500",
+      "name": "Battlefield™ 6 - Tombstone Pack",
+      "image": "",
+      "parent": "2807960",
+      "store_visible": false,
+      "metadata_file": "2807960/DLCs/3574500.json",
+      "metadata_status": "appinfo"
+    },
     "3583650": {
       "appid": "3583650",
       "name": "ARK: Lost Colony",
@@ -6017,6 +6205,15 @@
       "parent": "801800",
       "store_visible": false,
       "metadata_file": "801800/DLCs/3607720.json"
+    },
+    "3645440": {
+      "appid": "3645440",
+      "name": "BFC for Battlefield™ 6 and REDSEC",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3645440/a2160f4a3e1930504ec61533529a891ed203c6bd/header.jpg",
+      "parent": "2807960",
+      "store_visible": false,
+      "metadata_file": "2807960/DLCs/3645440.json",
+      "metadata_status": "appinfo"
     },
     "3653840": {
       "appid": "3653840",
@@ -6290,6 +6487,15 @@
       "store_visible": false,
       "metadata_file": "3357650/DLCs/3859930.json"
     },
+    "3880840": {
+      "appid": "3880840",
+      "name": "BF Pro Battlepass (Season 1)",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3880840/18e44997d1fd984c8e7eda5bf7b53f4066e969b2/header.jpg",
+      "parent": "2807960",
+      "store_visible": false,
+      "metadata_file": "2807960/DLCs/3880840.json",
+      "metadata_status": "appinfo"
+    },
     "3900330": {
       "appid": "3900330",
       "name": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles 2: Core Add-on Bundle",
@@ -6385,6 +6591,60 @@
       "parent": "699130",
       "store_visible": false,
       "metadata_file": "699130/DLCs/3930040.json"
+    },
+    "3933020": {
+      "appid": "3933020",
+      "name": "Rogue Ops Pack - Battlefield™ 6 and REDSEC",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3933020/7b1a068e5fc357ecac93be9751a8ba468e1c0b13/header.jpg",
+      "parent": "2807960",
+      "store_visible": false,
+      "metadata_file": "2807960/DLCs/3933020.json",
+      "metadata_status": "appinfo"
+    },
+    "3933030": {
+      "appid": "3933030",
+      "name": "Season 1 Starter Pack - Battlefield™ 6 and REDSEC",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3933030/d69cb4e798497bdd0f7f94889d14934b5ab07ef6/header.jpg",
+      "parent": "2807960",
+      "store_visible": false,
+      "metadata_file": "2807960/DLCs/3933030.json",
+      "metadata_status": "appinfo"
+    },
+    "3933040": {
+      "appid": "3933040",
+      "name": "Season 1 Advanced Pack - Battlefield™ 6 and REDSEC",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3933040/f0f2d3d4ee64497e6fc38dbd62b8e09449d9c291/header.jpg",
+      "parent": "2807960",
+      "store_visible": false,
+      "metadata_file": "2807960/DLCs/3933040.json",
+      "metadata_status": "appinfo"
+    },
+    "3933050": {
+      "appid": "3933050",
+      "name": "Lead the Way Pack - XP Boost & Tier Skip",
+      "image": "",
+      "parent": "2807960",
+      "store_visible": false,
+      "metadata_file": "2807960/DLCs/3933050.json",
+      "metadata_status": "appinfo"
+    },
+    "3933060": {
+      "appid": "3933060",
+      "name": "Lead the Way Pack - Content",
+      "image": "",
+      "parent": "2807960",
+      "store_visible": false,
+      "metadata_file": "2807960/DLCs/3933060.json",
+      "metadata_status": "appinfo"
+    },
+    "3933070": {
+      "appid": "3933070",
+      "name": "Lead the Way Pack - Battlefield™ 6 and REDSEC",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3933070/6c319264da2a493353d91cf5a46f3bdd9b27acd2/header.jpg",
+      "parent": "2807960",
+      "store_visible": false,
+      "metadata_file": "2807960/DLCs/3933070.json",
+      "metadata_status": "appinfo"
     },
     "3982300": {
       "appid": "3982300",
@@ -6538,6 +6798,51 @@
       "store_visible": false,
       "metadata_file": "2928600/DLCs/4010560.json"
     },
+    "4031710": {
+      "appid": "4031710",
+      "name": "Battlefield™ 6  Standard Edition Marker",
+      "image": "",
+      "parent": "2807960",
+      "store_visible": false,
+      "metadata_file": "2807960/DLCs/4031710.json",
+      "metadata_status": "appinfo"
+    },
+    "4031720": {
+      "appid": "4031720",
+      "name": "AppID 4031720",
+      "image": "",
+      "parent": "2807960",
+      "store_visible": false,
+      "metadata_file": "2807960/DLCs/4031720.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "4031730": {
+      "appid": "4031730",
+      "name": "Battlefield™ 6 Phantom Edition Marker",
+      "image": "",
+      "parent": "2807960",
+      "store_visible": false,
+      "metadata_file": "2807960/DLCs/4031730.json",
+      "metadata_status": "appinfo"
+    },
+    "4031740": {
+      "appid": "4031740",
+      "name": "Battlefield™ 6 Phantom Edition Pre-order Marker",
+      "image": "",
+      "parent": "2807960",
+      "store_visible": false,
+      "metadata_file": "2807960/DLCs/4031740.json",
+      "metadata_status": "appinfo"
+    },
+    "4031750": {
+      "appid": "4031750",
+      "name": "Battlefield™ Standard Edition Marker",
+      "image": "",
+      "parent": "2807960",
+      "store_visible": false,
+      "metadata_file": "2807960/DLCs/4031750.json",
+      "metadata_status": "appinfo"
+    },
     "4057370": {
       "appid": "4057370",
       "name": "World War Z x The Walking Dead",
@@ -6609,6 +6914,60 @@
       "parent": "3059520",
       "store_visible": false,
       "metadata_file": "3059520/DLCs/4148930.json",
+      "metadata_status": "appinfo"
+    },
+    "4149400": {
+      "appid": "4149400",
+      "name": "Season 2 Advanced Pack - Battlefield™ 6 and REDSEC",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4149400/0abab4b50176194fc29ac3c3eb45ff787ec0dd6b/header.jpg",
+      "parent": "2807960",
+      "store_visible": false,
+      "metadata_file": "2807960/DLCs/4149400.json",
+      "metadata_status": "appinfo"
+    },
+    "4149410": {
+      "appid": "4149410",
+      "name": "Season 2 Battlefield Pro - Battlefield™ 6 and REDSEC",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4149410/d2353b8f0eedd943da8fccdc3ccf1087ec0c118a/header.jpg",
+      "parent": "2807960",
+      "store_visible": false,
+      "metadata_file": "2807960/DLCs/4149410.json",
+      "metadata_status": "appinfo"
+    },
+    "4149420": {
+      "appid": "4149420",
+      "name": "Season 2 Battlefield Pro - XP Boost & Tier Skips - Battlefield™ 6 and REDSEC",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4149420/0239445139d1bc9feb4dfc853f128ed296f35eb6/header.jpg",
+      "parent": "2807960",
+      "store_visible": false,
+      "metadata_file": "2807960/DLCs/4149420.json",
+      "metadata_status": "appinfo"
+    },
+    "4149430": {
+      "appid": "4149430",
+      "name": "Season 2 Battlefield Pro Content - Battlefield™ 6 and REDSEC",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4149430/8f45cd1f2083fae6f29c9bfa1cf986bd600698cc/header.jpg",
+      "parent": "2807960",
+      "store_visible": false,
+      "metadata_file": "2807960/DLCs/4149430.json",
+      "metadata_status": "appinfo"
+    },
+    "4149440": {
+      "appid": "4149440",
+      "name": "Season 2 Starter Pack - Battlefield™ 6 and REDSEC",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4149440/b03c4d02de623d0706d6861d84f9d71fb672a078/header.jpg",
+      "parent": "2807960",
+      "store_visible": false,
+      "metadata_file": "2807960/DLCs/4149440.json",
+      "metadata_status": "appinfo"
+    },
+    "4149480": {
+      "appid": "4149480",
+      "name": "Toxic Tide Pack - Battlefield™ 6 and REDSEC",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4149480/9c87445a9485964c47a6d7c3af4efbc885760dce/header.jpg",
+      "parent": "2807960",
+      "store_visible": false,
+      "metadata_file": "2807960/DLCs/4149480.json",
       "metadata_status": "appinfo"
     },
     "4159460": {
@@ -6929,6 +7288,51 @@
       "metadata_file": "4356430/DLCs/4357630.json",
       "metadata_status": "appinfo"
     },
+    "4373810": {
+      "appid": "4373810",
+      "name": "Season 3 Advanced Pack - Battlefield™ 6 and REDSEC",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4373810/cdef26222902d38799c35c13532a79079142eac8/header.jpg",
+      "parent": "2807960",
+      "store_visible": false,
+      "metadata_file": "2807960/DLCs/4373810.json",
+      "metadata_status": "appinfo"
+    },
+    "4373820": {
+      "appid": "4373820",
+      "name": "Season 3 Battlefield Pro - Battlefield™ 6 and REDSEC",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4373820/0cd6c06ef0cf39f9883c29550b192d3ced2d7c5b/header.jpg",
+      "parent": "2807960",
+      "store_visible": false,
+      "metadata_file": "2807960/DLCs/4373820.json",
+      "metadata_status": "appinfo"
+    },
+    "4373830": {
+      "appid": "4373830",
+      "name": "Season 3 Battlefield Pro - Battlefield™ 6 and REDSEC Pre-Order Bonus",
+      "image": "",
+      "parent": "2807960",
+      "store_visible": false,
+      "metadata_file": "2807960/DLCs/4373830.json",
+      "metadata_status": "appinfo"
+    },
+    "4373840": {
+      "appid": "4373840",
+      "name": "Search and Destroy Pack - Battlefield™ 6 and REDSEC",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4373840/5139df26e836ed4874aa2e40a0e9d617db986a39/header.jpg",
+      "parent": "2807960",
+      "store_visible": false,
+      "metadata_file": "2807960/DLCs/4373840.json",
+      "metadata_status": "appinfo"
+    },
+    "4373850": {
+      "appid": "4373850",
+      "name": "Season 3 Starter Pack - Battlefield™ 6 and REDSEC",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4373850/d81a9c0d231934b1fbad3bbf8415984aeea9bfc3/header.jpg",
+      "parent": "2807960",
+      "store_visible": false,
+      "metadata_file": "2807960/DLCs/4373850.json",
+      "metadata_status": "appinfo"
+    },
     "4383600": {
       "appid": "4383600",
       "name": "World War Z - Chibi Bunko Skin Pack",
@@ -7066,6 +7470,51 @@
       "store_visible": false,
       "metadata_file": "1285190/DLCs/4598010.json"
     },
+    "4600460": {
+      "appid": "4600460",
+      "name": "Season 4 Advanced Pack - Battlefield™ 6 and REDSEC",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4600460/f99f2f974991f9c518141ac5e1a6543175e6b23e/header.jpg",
+      "parent": "2807960",
+      "store_visible": false,
+      "metadata_file": "2807960/DLCs/4600460.json",
+      "metadata_status": "appinfo"
+    },
+    "4600470": {
+      "appid": "4600470",
+      "name": "Season 4 Battlefield Pro - Battlefield™ 6 and REDSEC",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4600470/a340b5e62cc076b637c18579f06882f9b31bb31d/header.jpg",
+      "parent": "2807960",
+      "store_visible": false,
+      "metadata_file": "2807960/DLCs/4600470.json",
+      "metadata_status": "appinfo"
+    },
+    "4600480": {
+      "appid": "4600480",
+      "name": "Season 4 Battlefield Pro - Battlefield™ 6 and REDSEC Pre-Purchase Bonus",
+      "image": "",
+      "parent": "2807960",
+      "store_visible": false,
+      "metadata_file": "2807960/DLCs/4600480.json",
+      "metadata_status": "appinfo"
+    },
+    "4600490": {
+      "appid": "4600490",
+      "name": "Tsunami Clash Pack - Battlefield™ 6 and REDSEC",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4600490/ae8b639cc507ef23f295e7d92604181a702fc7bf/header.jpg",
+      "parent": "2807960",
+      "store_visible": false,
+      "metadata_file": "2807960/DLCs/4600490.json",
+      "metadata_status": "appinfo"
+    },
+    "4600500": {
+      "appid": "4600500",
+      "name": "Season 4 Starter Pack - Battlefield™ 6 and REDSEC",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4600500/d49c74459b7bf3c64e647c5e40b768ab68242f5b/header.jpg",
+      "parent": "2807960",
+      "store_visible": false,
+      "metadata_file": "2807960/DLCs/4600500.json",
+      "metadata_status": "appinfo"
+    },
     "4602020": {
       "appid": "4602020",
       "name": "Borderlands®4 - Bounty Pack 2: Vault Card 2",
@@ -7176,6 +7625,60 @@
       "metadata_file": "4356430/DLCs/4841760.json",
       "metadata_status": "parent_appinfo"
     },
+    "4888260": {
+      "appid": "4888260",
+      "name": "Season 5 Advanced Pack - Battlefield™ 6 and REDSEC",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4888260/5c59f9f1aff5c097851b533caebf30de3edfd0af/header.jpg",
+      "parent": "2807960",
+      "store_visible": false,
+      "metadata_file": "2807960/DLCs/4888260.json",
+      "metadata_status": "appinfo"
+    },
+    "4888270": {
+      "appid": "4888270",
+      "name": "Season 5 Battlefield Pro - Battlefield™ 6 and REDSEC",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4888270/08eb815ce56c3e92f136d81ada3447a214c7a9e0/header.jpg",
+      "parent": "2807960",
+      "store_visible": false,
+      "metadata_file": "2807960/DLCs/4888270.json",
+      "metadata_status": "appinfo"
+    },
+    "4888290": {
+      "appid": "4888290",
+      "name": "Lion's Share Pack - Battlefield™ 6 and REDSEC",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4888290/2d64923b59e4b2545f2f255ac923e1a63fde6746/header.jpg",
+      "parent": "2807960",
+      "store_visible": false,
+      "metadata_file": "2807960/DLCs/4888290.json",
+      "metadata_status": "appinfo"
+    },
+    "4888300": {
+      "appid": "4888300",
+      "name": "Season 5 Starter Pack - Battlefield™ 6 and REDSEC",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4888300/1050eea590d4b54475d55f14ba418912a584405e/header.jpg",
+      "parent": "2807960",
+      "store_visible": false,
+      "metadata_file": "2807960/DLCs/4888300.json",
+      "metadata_status": "appinfo"
+    },
+    "4888690": {
+      "appid": "4888690",
+      "name": "Ultimate Shortcut Kit - Battlefield™ 6 and REDSEC",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4888690/7e257ce5b9a547e3b9b3fa49b3834ebdaa401b8c/header.jpg",
+      "parent": "2807960",
+      "store_visible": false,
+      "metadata_file": "2807960/DLCs/4888690.json",
+      "metadata_status": "appinfo"
+    },
+    "4888700": {
+      "appid": "4888700",
+      "name": "Battlefield™ 6 - Game of the Year Upgrade",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4888700/2260e7626393194720f605b51042005b857f5da4/header.jpg",
+      "parent": "2807960",
+      "store_visible": false,
+      "metadata_file": "2807960/DLCs/4888700.json",
+      "metadata_status": "appinfo"
+    },
     "4996840": {
       "appid": "4996840",
       "name": "World War Z - Valhalla Raider Skin Pack",
@@ -7224,6 +7727,15 @@
       "store_visible": false,
       "metadata_file": "3008130/DLCs/5202030.json"
     },
+    "5421190": {
+      "appid": "5421190",
+      "name": "Battlefield™ 6 Game of the Year Edition Marker",
+      "image": "",
+      "parent": "2807960",
+      "store_visible": false,
+      "metadata_file": "2807960/DLCs/5421190.json",
+      "metadata_status": "appinfo"
+    },
     "5529860": {
       "appid": "5529860",
       "name": "Football Manager 27 - Free Weekend",
@@ -7264,6 +7776,14 @@
       "full_appinfo": 0,
       "steam_store": 0,
       "parent_appinfo": 2,
+      "missing_files": []
+    },
+    "2807960": {
+      "discovered": 51,
+      "stored": 51,
+      "full_appinfo": 50,
+      "steam_store": 0,
+      "parent_appinfo": 1,
       "missing_files": []
     }
   }
