@@ -11,6 +11,12 @@
       "exe": "platform/steam/PBZ.exe"
     }
   ],
+  "2807960": [
+    {
+      "name": "Chơi Campaign offline",
+      "exe": "SP/bf6.exe"
+    }
+  ],
   "1451190": [
     {
       "name": "Chơi offline",
