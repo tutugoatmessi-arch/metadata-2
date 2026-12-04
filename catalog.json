@@ -6818,6 +6818,75 @@
     "added_ts": 1791995254
   },
   {
+    "id": "game-2870790",
+    "appid": 2870790,
+    "name": "Dumpster Gang",
+    "developer": "Coyote House Games",
+    "publisher": "Curve Games",
+    "installdir": "Dumpster Gang",
+    "launch_exes": [
+      "RaccoonGame\\Binaries\\Win64\\RaccoonGame-Win64-Shipping.exe",
+      "RaccoonGame-Win64-Shipping.exe",
+      "Windows\\RaccoonGame\\Binaries\\Win64\\RaccoonGame-Win64-Shipping.exe"
+    ],
+    "launch_exe": "RaccoonGame\\Binaries\\Win64\\RaccoonGame-Win64-Shipping.exe",
+    "launch_exe_after_fix": "",
+    "build_id": "27058657",
+    "has_metadata": true,
+    "depot_base": 2870791,
+    "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/2870790/e369314d4800a6210b766c6ff60c5d53fb232df9/library_capsule.jpg",
+    "header_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/2870790/1e0fea89a4a95421f61a597e3ca46ab7708ec3bf/library_header.jpg",
+    "platforms": [
+      "Windows (64-bit)"
+    ],
+    "versions": [
+      {
+        "id": "27058657",
+        "branch": "public DUMPSTER GANG IS OUT NOW!",
+        "label": "public DUMPSTER GANG IS OUT NOW! - Build 27058657 (12/01/2026)",
+        "is_ready": true,
+        "is_recommended": true,
+        "manifest_depots": [
+          "228989",
+          "228990",
+          "2870791"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      }
+    ],
+    "languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "all_languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "json_rev": 1,
+    "added_ts": 1796390835
+  },
+  {
     "id": "game-287700",
     "appid": 287700,
     "name": "METAL GEAR SOLID V: THE PHANTOM PAIN",
