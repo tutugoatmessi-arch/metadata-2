@@ -10054,6 +10054,78 @@
     "added_ts": 1794168178
   },
   {
+    "id": "game-4000",
+    "appid": 4000,
+    "name": "Garry's Mod",
+    "developer": "Facepunch Studios",
+    "publisher": "Valve",
+    "installdir": "GarrysMod",
+    "launch_exes": [
+      "gmod.exe",
+      "hl2_osx",
+      "hl2.sh"
+    ],
+    "launch_exe": "gmod.exe",
+    "launch_exe_after_fix": "",
+    "build_id": "27128702",
+    "has_metadata": true,
+    "depot_base": 4002,
+    "poster_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/4000/library_600x900.jpg",
+    "header_url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/4000/library_header.jpg",
+    "platforms": [
+      "Windows (64-bit)",
+      "Windows (32-bit)"
+    ],
+    "versions": [
+      {
+        "id": "27128702",
+        "branch": "public December 2026 Patch",
+        "label": "public December 2026 Patch - Build 27128702 (12/04/2026)",
+        "is_ready": true,
+        "is_recommended": true,
+        "manifest_depots": [
+          "4001",
+          "4002",
+          "4003",
+          "4004",
+          "228990"
+        ],
+        "languages": [
+          {
+            "id": 0,
+            "key": "lang:default",
+            "lang": "default",
+            "label": "Default",
+            "source": "base",
+            "is_default": true
+          }
+        ]
+      }
+    ],
+    "languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "all_languages": [
+      {
+        "id": 0,
+        "key": "lang:default",
+        "lang": "default",
+        "label": "Default",
+        "source": "base",
+        "is_default": true
+      }
+    ],
+    "json_rev": 1,
+    "added_ts": 1796488897
+  },
+  {
     "id": "game-418370",
     "appid": 418370,
     "name": "Resident Evil 7 Biohazard",
