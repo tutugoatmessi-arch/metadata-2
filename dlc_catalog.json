@@ -1,7 +1,7 @@
 {
-  "updated_at": 1796448724,
-  "total_games": 75,
-  "total_dlcs": 840,
+  "updated_at": 1796451166,
+  "total_games": 76,
+  "total_dlcs": 845,
   "games": {
     "1030840": [
       "1316300"
@@ -113,6 +113,13 @@
     ],
     "1693980": [
       "2164210"
+    ],
+    "1716740": [
+      "2401180",
+      "2401181",
+      "2721670",
+      "2792440",
+      "3763700"
     ],
     "1790600": [
       "2957460",
@@ -3654,6 +3661,24 @@
       "store_visible": false,
       "metadata_file": ""
     },
+    "2401180": {
+      "appid": "2401180",
+      "name": "STARFIELD DIGITAL PREMIUM EDITION UPGRADE",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2401180/header.jpg",
+      "parent": "1716740",
+      "store_visible": false,
+      "metadata_file": "1716740/DLCs/2401180.json",
+      "metadata_status": "appinfo"
+    },
+    "2401181": {
+      "appid": "2401181",
+      "name": "Starfield - Preorder",
+      "image": "",
+      "parent": "1716740",
+      "store_visible": false,
+      "metadata_file": "1716740/DLCs/2401181.json",
+      "metadata_status": "appinfo"
+    },
     "2438750": {
       "appid": "2438750",
       "name": "Like a Dragon Gaiden: The Man Who Erased His Name - Legendary Fighter Pack",
@@ -3998,6 +4023,15 @@
       "store_visible": false,
       "metadata_file": "1971870/DLCs/2695690.json"
     },
+    "2721670": {
+      "appid": "2721670",
+      "name": "Starfield - Shattered Space",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2721670/header.jpg",
+      "parent": "1716740",
+      "store_visible": false,
+      "metadata_file": "1716740/DLCs/2721670.json",
+      "metadata_status": "appinfo"
+    },
     "2765950": {
       "appid": "2765950",
       "name": "HELLDIVERS™ 2 - TR-117 Alpha Commander",
@@ -4053,6 +4087,15 @@
       "parent": "1149460",
       "store_visible": false,
       "metadata_file": "1149460/DLCs/2791000.json"
+    },
+    "2792440": {
+      "appid": "2792440",
+      "name": "Starfield - Creations",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2792440/header.jpg",
+      "parent": "1716740",
+      "store_visible": false,
+      "metadata_file": "1716740/DLCs/2792440.json",
+      "metadata_status": "appinfo"
     },
     "2806770": {
       "appid": "2806770",
@@ -6426,6 +6469,15 @@
       "store_visible": false,
       "metadata_file": "1971870/DLCs/3749220.json"
     },
+    "3763700": {
+      "appid": "3763700",
+      "name": "Starfield - Terran Armada",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3763700/9e6877986ccf352e6c5a73d2973ace1190c824dc/header.jpg",
+      "parent": "1716740",
+      "store_visible": false,
+      "metadata_file": "1716740/DLCs/3763700.json",
+      "metadata_status": "appinfo"
+    },
     "3774080": {
       "appid": "3774080",
       "name": "纸嫁衣7卿不负-原画与设定集",
@@ -7852,6 +7904,14 @@
       "discovered": 6,
       "stored": 6,
       "full_appinfo": 6,
+      "steam_store": 0,
+      "parent_appinfo": 0,
+      "missing_files": []
+    },
+    "1716740": {
+      "discovered": 5,
+      "stored": 5,
+      "full_appinfo": 5,
       "steam_store": 0,
       "parent_appinfo": 0,
       "missing_files": []

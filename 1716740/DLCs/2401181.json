@@ -1,0 +1,20 @@
+{
+  "_change_number": 20445399,
+  "_missing_token": false,
+  "_sha": "45b3b08b9070e57b5ca07607d50555c49fe540d9",
+  "_size": 306,
+  "appid": "2401181",
+  "common": {
+    "associations": {},
+    "gameid": "2401181",
+    "name": "Starfield - Preorder",
+    "parent": "1716740",
+    "releasestate": "released",
+    "type": "DLC"
+  },
+  "extended": {
+    "activationonlydlc": "1",
+    "dlcforappid": "1716740",
+    "mustownapptopurchase": "1716740"
+  }
+}
