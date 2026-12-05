@@ -11,6 +11,16 @@
       "exe": "platform/steam/PBZ.exe"
     }
   ],
+  "289070": [
+    {
+      "name": "Chơi Civilization VI",
+      "exe": "Base/Binaries/Win64Steam/CivilizationVI.exe"
+    },
+    {
+      "name": "Chơi Civilization VI DX12",
+      "exe": "Base/Binaries/Win64Steam/CivilizationVI_DX12.exe"
+    }
+  ],
   "2807960": [
     {
       "name": "Chơi Campaign offline",
