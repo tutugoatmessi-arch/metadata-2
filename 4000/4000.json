@@ -1,0 +1,644 @@
+{
+  "_lastChecked": 1796488723,
+  "_history": [
+    {
+      "buildId": "27128702",
+      "branch": "public December 2026 Patch",
+      "timeUpdated": 1796336972,
+      "firstSeen": 1796488822,
+      "manifests": {
+        "4001": {
+          "gid": "5543352901394791871",
+          "size": 6825303065,
+          "download": 3577617968
+        },
+        "4002": {
+          "gid": "7548564378877286248",
+          "size": 505205698,
+          "download": 197877552
+        },
+        "4003": {
+          "gid": "177726069485756695",
+          "size": 277849754,
+          "download": 65258432
+        },
+        "4004": {
+          "gid": "5143526130592293759",
+          "size": 160071162,
+          "download": 38001648
+        },
+        "228990": {
+          "gid": "1829726630299308803",
+          "size": 102931551,
+          "download": 100658080
+        }
+      }
+    }
+  ],
+  "_change_number": 41848156,
+  "_missing_token": false,
+  "_sha": "782715198511403e5b97e15ed057c59604966a56",
+  "_size": 12919,
+  "appid": "4000",
+  "common": {
+    "associations": {
+      "0": {
+        "name": "Facepunch Studios",
+        "type": "developer"
+      },
+      "1": {
+        "name": "Valve",
+        "type": "publisher"
+      }
+    },
+    "category": {
+      "category_1": "1",
+      "category_12": "1",
+      "category_13": "1",
+      "category_16": "1",
+      "category_17": "1",
+      "category_2": "1",
+      "category_22": "1",
+      "category_23": "1",
+      "category_27": "1",
+      "category_29": "1",
+      "category_30": "1",
+      "category_36": "1",
+      "category_38": "1",
+      "category_42": "1",
+      "category_45": "1",
+      "category_46": "1",
+      "category_47": "1",
+      "category_48": "1",
+      "category_49": "1",
+      "category_62": "1",
+      "category_66": "1",
+      "category_68": "1",
+      "category_69": "1",
+      "category_74": "1",
+      "category_78": "1",
+      "category_79": "1",
+      "category_8": "1",
+      "category_9": "1"
+    },
+    "clienticns": "484ca3cd6b74bdbfe5189825253d41a7d19e947a",
+    "clienticon": "01b545c997d68f6c4ac18ccef6c57d1d5d690e03",
+    "clienttga": "3bf1b882f23a2b15b1a65eb1b9fc06b2a0603f2b",
+    "community_hub_visible": "1",
+    "community_visible_stats": "1",
+    "controllertagwizard": "1",
+    "eulas": {
+      "0": {
+        "id": "4000_eula_0",
+        "name": "Facepunch Terms of Service",
+        "url": "https://store.steampowered.com//eula/4000_eula_0",
+        "version": "10"
+      },
+      "1": {
+        "id": "4000_eula_1",
+        "name": "Facepunch Privacy Policy",
+        "url": "https://store.steampowered.com//eula/4000_eula_1",
+        "version": "4"
+      }
+    },
+    "gameid": "4000",
+    "genres": {
+      "0": "4",
+      "1": "23",
+      "2": "28"
+    },
+    "header_image": {
+      "english": "header.jpg"
+    },
+    "icon": "4a6f25cfa2426445d0d9d6e233408de4d371ce8b",
+    "languages": {
+      "english": "1",
+      "norwegian": "1",
+      "russian": "1",
+      "schinese": "1",
+      "spanish": "1",
+      "turkish": "1"
+    },
+    "library_assets": {
+      "library_capsule": "en",
+      "library_header": "en",
+      "library_hero": "en",
+      "library_logo": "en",
+      "logo_position": {
+        "height_pct": "96.35258143682594",
+        "pinned_position": "CenterCenter",
+        "width_pct": "61.7482837528604"
+      }
+    },
+    "library_assets_full": {
+      "library_capsule": {
+        "image": {
+          "english": "library_600x900.jpg"
+        },
+        "image2x": {
+          "english": "library_600x900_2x.jpg"
+        }
+      },
+      "library_header": {
+        "image": {
+          "english": "library_header.jpg"
+        },
+        "image2x": {
+          "english": "library_header_2x.jpg"
+        }
+      },
+      "library_hero": {
+        "image": {
+          "english": "library_hero.jpg"
+        },
+        "image2x": {
+          "english": "library_hero_2x.jpg"
+        }
+      },
+      "library_logo": {
+        "image": {
+          "english": "logo.png"
+        },
+        "image2x": {
+          "english": "logo_2x.png"
+        },
+        "logo_position": {
+          "height_pct": "96.35258143682594",
+          "pinned_position": "CenterCenter",
+          "width_pct": "61.7482837528604"
+        }
+      }
+    },
+    "linuxclienticon": "955f5f7db5d5423ef8bc5875153d536843313316",
+    "logo": "70ef9d2ec9f0f4560c3cb9fee6cc3665c93c8d0c",
+    "logo_small": "70ef9d2ec9f0f4560c3cb9fee6cc3665c93c8d0c_thumb",
+    "metacritic_url": "pc/garrysmod",
+    "name": "Garry's Mod",
+    "original_release_date": "1164787200",
+    "osarch": "",
+    "oscpu": "",
+    "osextended": "",
+    "oslist": "windows,linux",
+    "primary_genre": "23",
+    "review_percentage": "96",
+    "review_score": "9",
+    "small_capsule": {
+      "english": "2e52d9b905feebfdaaf2db6ad7afece10991d504/capsule_231x87.jpg"
+    },
+    "steam_deck_compatibility": {
+      "category": "2",
+      "configuration": {
+        "gamescope_frame_limiter_not_supported": "0",
+        "hdr_support": "0",
+        "non_deck_display_glyphs": "1",
+        "primary_player_is_controller_slot_0": "0",
+        "proton_compat_config": "gamedrive,",
+        "recommended_runtime": "native",
+        "requires_h264": "0",
+        "requires_internet_for_setup": "0",
+        "requires_internet_for_singleplayer": "0",
+        "requires_manual_keyboard_invoke": "1",
+        "requires_non_controller_launcher_nav": "0",
+        "requires_proton_soundfonts": "0",
+        "requires_voice_files": "0",
+        "small_text": "0",
+        "supported_input": "gamepad"
+      },
+      "steam_machine_compatibility": "2",
+      "steam_machine_tests": {
+        "0": {
+          "display": "3",
+          "token": "#SteamMachine_TestResult_DefaultControllerConfigNotFullyFunctional"
+        },
+        "1": {
+          "display": "3",
+          "token": "#SteamMachine_TestResult_ControllerGlyphsDoNotMatchDevice"
+        },
+        "2": {
+          "display": "3",
+          "token": "#SteamMachine_TestResult_TextInputDoesNotAutomaticallyInvokesKeyboard"
+        },
+        "3": {
+          "display": "4",
+          "token": "#SteamMachine_TestResult_DefaultConfigurationIsPerformant"
+        }
+      },
+      "steamos_compatibility": "2",
+      "steamos_tests": {
+        "0": {
+          "display": "3",
+          "token": "#SteamOS_TestResult_GameStartupFunctional"
+        },
+        "1": {
+          "display": "1",
+          "token": "#SteamOS_TestResult_DefaultControllerConfigNotFullyFunctional"
+        },
+        "2": {
+          "display": "1",
+          "token": "#SteamOS_TestResult_TextInputDoesNotAutomaticallyInvokesKeyboard"
+        }
+      },
+      "test_timestamp": "1690848000",
+      "tested_build_id": "8912316",
+      "tests": {
+        "0": {
+          "display": "3",
+          "token": "#SteamDeckVerified_TestResult_DefaultControllerConfigNotFullyFunctional"
+        },
+        "1": {
+          "display": "3",
+          "token": "#SteamDeckVerified_TestResult_ControllerGlyphsDoNotMatchDeckDevice"
+        },
+        "2": {
+          "display": "3",
+          "token": "#SteamDeckVerified_TestResult_TextInputDoesNotAutomaticallyInvokesKeyboard"
+        },
+        "3": {
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_InterfaceTextIsLegible"
+        },
+        "4": {
+          "display": "4",
+          "token": "#SteamDeckVerified_TestResult_DefaultConfigurationIsPerformant"
+        }
+      }
+    },
+    "steam_release_date": "1164787200",
+    "store_asset_mtime": "1753371632",
+    "store_tags": {
+      "0": "3810",
+      "1": "1669",
+      "10": "599",
+      "11": "1719",
+      "12": "3843",
+      "13": "1774",
+      "14": "1685",
+      "15": "19",
+      "16": "492",
+      "17": "1775",
+      "18": "4175",
+      "19": "3834",
+      "2": "3859",
+      "3": "3968",
+      "4": "1643",
+      "5": "4136",
+      "6": "597",
+      "7": "3839",
+      "8": "4182",
+      "9": "1663"
+    },
+    "supported_languages": {
+      "brazilian": {
+        "supported": "true"
+      },
+      "bulgarian": {
+        "supported": "true"
+      },
+      "croatian": {
+        "supported": "true"
+      },
+      "czech": {
+        "supported": "true"
+      },
+      "danish": {
+        "supported": "true"
+      },
+      "dutch": {
+        "supported": "true"
+      },
+      "english": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "estonian": {
+        "supported": "true"
+      },
+      "finnish": {
+        "supported": "true"
+      },
+      "french": {
+        "supported": "true"
+      },
+      "german": {
+        "supported": "true"
+      },
+      "greek": {
+        "supported": "true"
+      },
+      "hebrew": {
+        "supported": "true"
+      },
+      "hungarian": {
+        "supported": "true"
+      },
+      "italian": {
+        "supported": "true"
+      },
+      "japanese": {
+        "supported": "true"
+      },
+      "koreana": {
+        "supported": "true"
+      },
+      "lithuanian": {
+        "supported": "true"
+      },
+      "norwegian": {
+        "supported": "true"
+      },
+      "polish": {
+        "supported": "true"
+      },
+      "portuguese": {
+        "supported": "true"
+      },
+      "russian": {
+        "supported": "true"
+      },
+      "schinese": {
+        "supported": "true"
+      },
+      "slovak": {
+        "supported": "true"
+      },
+      "spanish": {
+        "supported": "true"
+      },
+      "swedish": {
+        "supported": "true"
+      },
+      "tchinese": {
+        "supported": "true"
+      },
+      "thai": {
+        "supported": "true"
+      },
+      "turkish": {
+        "supported": "true"
+      },
+      "ukrainian": {
+        "supported": "true"
+      },
+      "vietnamese": {
+        "supported": "true"
+      }
+    },
+    "type": "game",
+    "workshop_visible": "1"
+  },
+  "config": {
+    "app_mappings": {
+      "0": {
+        "branch": "default",
+        "platform": "linux",
+        "tool": "SteamLinuxRuntime_scout"
+      },
+      "1": {
+        "branch": "dev",
+        "platform": "linux",
+        "tool": "SteamLinuxRuntime_4"
+      },
+      "2": {
+        "branch": "x86-64",
+        "platform": "linux",
+        "tool": "SteamLinuxRuntime_scout"
+      }
+    },
+    "installdir": "GarrysMod",
+    "launch": {
+      "0": {
+        "arguments": "-steam",
+        "config": {
+          "oslist": "windows"
+        },
+        "description": "Play Garry's Mod",
+        "description_loc": {
+          "english": "Play Garry's Mod"
+        },
+        "executable": "gmod.exe",
+        "type": "default"
+      },
+      "1": {
+        "arguments": "-steam -game garrysmod",
+        "config": {
+          "oslist": "macos"
+        },
+        "description": "Play Garry's Mod",
+        "executable": "hl2_osx"
+      },
+      "2": {
+        "arguments": "-steam -game garrysmod",
+        "config": {
+          "oslist": "linux"
+        },
+        "description": "Play Garry's Mod",
+        "executable": "hl2.sh"
+      }
+    },
+    "steamcontrollertouchconfigdetails": {
+      "2096373845": {
+        "controller_type": "controller_mobile_touch",
+        "enabled_branches": "default",
+        "use_action_block": "false"
+      }
+    },
+    "steamcontrollertouchtemplateindex": "1"
+  },
+  "depots": {
+    "228990": {
+      "config": {
+        "oslist": "windows"
+      },
+      "depotfromapp": "228980",
+      "sharedinstall": "1",
+      "manifests": {
+        "public": {
+          "download": "100658080",
+          "gid": "1829726630299308803",
+          "size": "102931551"
+        }
+      }
+    },
+    "4001": {
+      "manifests": {
+        "dev": {
+          "download": "3584110768",
+          "gid": "3398784832220957703",
+          "size": "6835658310"
+        },
+        "prerelease": {
+          "download": "3577617968",
+          "gid": "5543352901394791871",
+          "size": "6825303065"
+        },
+        "public": {
+          "download": "3577617968",
+          "gid": "5543352901394791871",
+          "size": "6825303065"
+        },
+        "x86-64": {
+          "download": "3569600512",
+          "gid": "6983859029331696028",
+          "size": "6779325133"
+        }
+      },
+      "systemdefined": "1"
+    },
+    "4002": {
+      "config": {
+        "oslist": "windows"
+      },
+      "manifests": {
+        "dev": {
+          "download": "197524256",
+          "gid": "3119208197028494797",
+          "size": "503175695"
+        },
+        "prerelease": {
+          "download": "197877552",
+          "gid": "7548564378877286248",
+          "size": "505205698"
+        },
+        "public": {
+          "download": "197877552",
+          "gid": "7548564378877286248",
+          "size": "505205698"
+        },
+        "x86-64": {
+          "download": "188785392",
+          "gid": "3999147193242407592",
+          "size": "503546430"
+        }
+      },
+      "systemdefined": "1"
+    },
+    "4003": {
+      "config": {
+        "oslist": "linux"
+      },
+      "manifests": {
+        "dev": {
+          "download": "102565776",
+          "gid": "7424458625215044727",
+          "size": "381677358"
+        },
+        "prerelease": {
+          "download": "65258432",
+          "gid": "177726069485756695",
+          "size": "277849754"
+        },
+        "public": {
+          "download": "65258432",
+          "gid": "177726069485756695",
+          "size": "277849754"
+        },
+        "x86-64": {
+          "download": "109724816",
+          "gid": "2908786715360592938",
+          "size": "371272769"
+        }
+      },
+      "systemdefined": "1"
+    },
+    "4004": {
+      "config": {
+        "oslist": "macos"
+      },
+      "manifests": {
+        "dev": {
+          "download": "16932816",
+          "gid": "4840543971440884385",
+          "size": "98941046"
+        },
+        "prerelease": {
+          "download": "38001648",
+          "gid": "5143526130592293759",
+          "size": "160071162"
+        },
+        "public": {
+          "download": "38001648",
+          "gid": "5143526130592293759",
+          "size": "160071162"
+        },
+        "x86-64": {
+          "download": "82481328",
+          "gid": "3581013300882680377",
+          "size": "260252697"
+        }
+      },
+      "systemdefined": "1"
+    },
+    "branches": {
+      "dev": {
+        "buildid": "27155283",
+        "description": "Development branch - Live daily updates",
+        "timebuildupdated": "1796421137",
+        "timeupdated": "1796421137"
+      },
+      "prerelease": {
+        "buildid": "27128702",
+        "description": "Preview of the next Default Public Version",
+        "timebuildupdated": "1796336984",
+        "timeupdated": "1796336984"
+      },
+      "public": {
+        "buildid": "27128702",
+        "timebuildupdated": "1796336984",
+        "timeupdated": "1796337110"
+      },
+      "x86-64": {
+        "buildid": "27129456",
+        "description": "Linux and MacOS 64-bit binaries & Chromium Embedded Framework",
+        "timebuildupdated": "1796339543",
+        "timeupdated": "1796339543"
+      }
+    },
+    "depotdeltapatches": "1",
+    "markdlcdepots": "0",
+    "overridescddb": "1",
+    "privatebranches": "1",
+    "workshopdepot": "4000"
+  },
+  "extended": {
+    "aliases": "gmod",
+    "developer": "Facepunch Studios",
+    "developer_url": "http://www.garry.tv/",
+    "gamedir": "garrysmod",
+    "homepage": "https://gmod.facepunch.com",
+    "icon": "steam/games/icon_garrysmod",
+    "mustownapptopurchase": "215",
+    "noservers": "0",
+    "order": "1",
+    "primarycache": "4001",
+    "publisher": "Valve",
+    "serverbrowsername": "Garry's Mod",
+    "sourcegame": "1",
+    "state": "eStateAvailable",
+    "vacmacmodulecache": "160",
+    "vacmodulecache": "202",
+    "vacmodulefilename": "sourceinit.dat",
+    "validoslist": "macos,windows"
+  },
+  "ufs": {
+    "maxnumfiles": "10000",
+    "quota": "1073741824",
+    "savefiles": {
+      "0": {
+        "path": "garrysmod/saves/",
+        "pattern": "*",
+        "root": "gameinstall"
+      },
+      "1": {
+        "path": "garrysmod/dupes/",
+        "pattern": "*",
+        "root": "gameinstall"
+      },
+      "2": {
+        "path": "garrysmod/demos/",
+        "pattern": "*",
+        "root": "gameinstall"
+      }
+    }
+  }
+}
