@@ -1,0 +1,154 @@
+{
+  "_change_number": 41766012,
+  "_missing_token": false,
+  "_sha": "dc7682dedcf98530cd647a7aa95451ec8ca9efe3",
+  "_size": 3029,
+  "appid": "5326990",
+  "common": {
+    "associations": {
+      "0": {
+        "name": "VOID Interactive",
+        "type": "developer"
+      },
+      "1": {
+        "name": "VOID Interactive",
+        "type": "publisher"
+      }
+    },
+    "category": {
+      "category_1": "1",
+      "category_2": "1",
+      "category_22": "1",
+      "category_23": "1",
+      "category_28": "1",
+      "category_38": "1",
+      "category_45": "1",
+      "category_46": "1",
+      "category_55": "1",
+      "category_56": "1",
+      "category_57": "1",
+      "category_58": "1",
+      "category_9": "1"
+    },
+    "content_descriptors": {
+      "0": "1",
+      "1": "2",
+      "2": "5"
+    },
+    "content_descriptors_including_dlc": {
+      "0": "1",
+      "1": "2",
+      "2": "5"
+    },
+    "controller_support": "full",
+    "exfgls": "9",
+    "gameid": "5326990",
+    "genres": {
+      "0": "1",
+      "1": "25",
+      "2": "23",
+      "3": "37"
+    },
+    "header_image": {
+      "english": "4a989ff76bf2dc1c4a2a520e8e913dda9b907af2/header.jpg"
+    },
+    "library_assets": {
+      "library_header": "en"
+    },
+    "library_assets_full": {
+      "library_header": {
+        "image": {
+          "english": "4a989ff76bf2dc1c4a2a520e8e913dda9b907af2/library_header.jpg"
+        },
+        "image2x": {
+          "english": "4a989ff76bf2dc1c4a2a520e8e913dda9b907af2/library_header_2x.jpg"
+        }
+      }
+    },
+    "name": "Ready or Not: Aftermath Set",
+    "osarch": "64",
+    "oscpu": "",
+    "osextended": "",
+    "oslist": "windows",
+    "parent": "1144200",
+    "primary_genre": "1",
+    "releasestate": "released",
+    "review_percentage": "90",
+    "review_score": "8",
+    "small_capsule": {
+      "english": "6c096eb16bcb32956daef08fab93e95233f20024/capsule_231x87.jpg"
+    },
+    "steam_release_date": "1793725218",
+    "store_asset_mtime": "1792669714",
+    "store_screenshot": "25eec75be942d6df8d372996cc270410d64de7e5/ss_25eec75be942d6df8d372996cc270410d64de7e5.jpg",
+    "store_tags": {
+      "0": "19",
+      "1": "492",
+      "2": "21",
+      "3": "113",
+      "4": "4345",
+      "5": "4667"
+    },
+    "supported_languages": {
+      "english": {
+        "full_audio": "true",
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "french": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "german": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "italian": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "japanese": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "koreana": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "polish": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "portuguese": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "russian": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "schinese": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "spanish": {
+        "subtitles": "true",
+        "supported": "true"
+      },
+      "turkish": {
+        "subtitles": "true",
+        "supported": "true"
+      }
+    },
+    "type": "DLC"
+  },
+  "extended": {
+    "developer": "VOID Interactive",
+    "dlcavailableonstore": "1",
+    "dlcforappid": "1144200",
+    "homepage": "https://voidinteractive.net",
+    "isfreeapp": "1",
+    "mustownapptopurchase": "1144200",
+    "publisher": "VOID Interactive"
+  }
+}

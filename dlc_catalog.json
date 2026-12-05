@@ -1,7 +1,7 @@
 {
-  "updated_at": 1796401176,
-  "total_games": 74,
-  "total_dlcs": 834,
+  "updated_at": 1796448724,
+  "total_games": 75,
+  "total_dlcs": 840,
   "games": {
     "1030840": [
       "1316300"
@@ -10,6 +10,14 @@
       "2060310",
       "2138330",
       "2441600"
+    ],
+    "1144200": [
+      "1844910",
+      "3015760",
+      "3174120",
+      "4224910",
+      "5326990",
+      "5354180"
     ],
     "1149460": [
       "1648532",
@@ -3045,6 +3053,15 @@
       "store_visible": false,
       "metadata_file": "1811260/DLCs/1827530.json"
     },
+    "1844910": {
+      "appid": "1844910",
+      "name": "Ready or Not: Supporter Edition",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1844910/header.jpg",
+      "parent": "1144200",
+      "store_visible": false,
+      "metadata_file": "1144200/DLCs/1844910.json",
+      "metadata_status": "appinfo"
+    },
     "1887560": {
       "appid": "1887560",
       "name": "Fjordur - ARK Expansion Map",
@@ -4349,6 +4366,15 @@
       "store_visible": false,
       "metadata_file": "2840770/DLCs/3005010.json"
     },
+    "3015760": {
+      "appid": "3015760",
+      "name": "Ready or Not: Home Invasion",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3015760/header.jpg",
+      "parent": "1144200",
+      "store_visible": false,
+      "metadata_file": "1144200/DLCs/3015760.json",
+      "metadata_status": "appinfo"
+    },
     "3028320": {
       "appid": "3028320",
       "name": "Battlefield™ 6 Marker",
@@ -4998,6 +5024,15 @@
       "parent": "2651280",
       "store_visible": false,
       "metadata_file": "2651280/DLCs/3172660.json"
+    },
+    "3174120": {
+      "appid": "3174120",
+      "name": "Ready or Not: Dark Waters",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3174120/header.jpg",
+      "parent": "1144200",
+      "store_visible": false,
+      "metadata_file": "1144200/DLCs/3174120.json",
+      "metadata_status": "appinfo"
     },
     "3179910": {
       "appid": "3179910",
@@ -7144,6 +7179,15 @@
       "store_visible": false,
       "metadata_file": "553850/DLCs/4199890.json"
     },
+    "4224910": {
+      "appid": "4224910",
+      "name": "Ready or Not: Boiling Point",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4224910/e1b801dc894a26c261abdb8f25b30fc83ef0a523/header.jpg",
+      "parent": "1144200",
+      "store_visible": false,
+      "metadata_file": "1144200/DLCs/4224910.json",
+      "metadata_status": "appinfo"
+    },
     "4232000": {
       "appid": "4232000",
       "name": "Nioh 3 - Kusanagi Netsuke Charm",
@@ -7727,6 +7771,24 @@
       "store_visible": false,
       "metadata_file": "3008130/DLCs/5202030.json"
     },
+    "5326990": {
+      "appid": "5326990",
+      "name": "Ready or Not: Aftermath Set",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5326990/4a989ff76bf2dc1c4a2a520e8e913dda9b907af2/header.jpg",
+      "parent": "1144200",
+      "store_visible": false,
+      "metadata_file": "1144200/DLCs/5326990.json",
+      "metadata_status": "appinfo"
+    },
+    "5354180": {
+      "appid": "5354180",
+      "name": "Ready or Not: The Fifth Gate",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5354180/25cf09d7b1a9062ddf81711e4e03541082c76c3c/header.jpg",
+      "parent": "1144200",
+      "store_visible": false,
+      "metadata_file": "1144200/DLCs/5354180.json",
+      "metadata_status": "appinfo"
+    },
     "5421190": {
       "appid": "5421190",
       "name": "Battlefield™ 6 Game of the Year Edition Marker",
@@ -7784,6 +7846,14 @@
       "full_appinfo": 50,
       "steam_store": 0,
       "parent_appinfo": 1,
+      "missing_files": []
+    },
+    "1144200": {
+      "discovered": 6,
+      "stored": 6,
+      "full_appinfo": 6,
+      "steam_store": 0,
+      "parent_appinfo": 0,
       "missing_files": []
     }
   }
