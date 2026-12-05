@@ -1,7 +1,7 @@
 {
-  "updated_at": 1796451166,
-  "total_games": 76,
-  "total_dlcs": 845,
+  "updated_at": 1796482764,
+  "total_games": 77,
+  "total_dlcs": 848,
   "games": {
     "1030840": [
       "1316300"
@@ -391,6 +391,11 @@
       "3289790",
       "3117420",
       "3308900"
+    ],
+    "2264340": [
+      "3051130",
+      "3051140",
+      "3051150"
     ],
     "231670": [
       "261200"
@@ -4476,6 +4481,33 @@
       "store_visible": false,
       "metadata_file": "1971870/DLCs/3049390.json"
     },
+    "3051130": {
+      "appid": "3051130",
+      "name": "AppID 3051130",
+      "image": "",
+      "parent": "2264340",
+      "store_visible": false,
+      "metadata_file": "2264340/DLCs/3051130.json",
+      "metadata_status": "parent_appinfo"
+    },
+    "3051140": {
+      "appid": "3051140",
+      "name": "TIEBREAK - Vintage Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3051140/header.jpg",
+      "parent": "2264340",
+      "store_visible": false,
+      "metadata_file": "2264340/DLCs/3051140.json",
+      "metadata_status": "appinfo"
+    },
+    "3051150": {
+      "appid": "3051150",
+      "name": "TIEBREAK - Djokovic Challenges Pack",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3051150/header.jpg",
+      "parent": "2264340",
+      "store_visible": false,
+      "metadata_file": "2264340/DLCs/3051150.json",
+      "metadata_status": "appinfo"
+    },
     "3052290": {
       "appid": "3052290",
       "name": "Icarus: Matariki Holiday Mission",
@@ -7914,6 +7946,14 @@
       "full_appinfo": 5,
       "steam_store": 0,
       "parent_appinfo": 0,
+      "missing_files": []
+    },
+    "2264340": {
+      "discovered": 3,
+      "stored": 3,
+      "full_appinfo": 2,
+      "steam_store": 0,
+      "parent_appinfo": 1,
       "missing_files": []
     }
   }
